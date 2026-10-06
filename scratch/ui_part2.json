@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "ui-btn-251",
+    "title": "Desktop Monitor Display",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "monitor, screen, desktop, pc, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\"/><line x1=\"8\" y1=\"21\" x2=\"16\" y2=\"21\"/><line x1=\"12\" y1=\"17\" x2=\"12\" y2=\"21\"/></svg>"
+  },
+  {
+    "id": "ui-btn-252",
+    "title": "Laptop Computer Open",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "laptop, computer, macbook, portable, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"12\" rx=\"2\"/><line x1=\"2\" y1=\"20\" x2=\"22\" y2=\"20\"/></svg>"
+  },
+  {
+    "id": "ui-btn-253",
+    "title": "Tablet iPad Touch",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "tablet, ipad, touchscreen, device, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><line x1=\"12\" y1=\"18\" x2=\"12.01\" y2=\"18\"/></svg>"
+  },
+  {
+    "id": "ui-btn-254",
+    "title": "Smartphone Mobile Phone",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "mobile, phone, smartphone, cell, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"2\" width=\"14\" height=\"20\" rx=\"2\"/><line x1=\"12\" y1=\"18\" x2=\"12.01\" y2=\"18\"/></svg>"
+  },
+  {
+    "id": "ui-btn-255",
+    "title": "Smartwatch Wrist Wearable",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "watch, wearable, wrist, smartwatch, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"7\" width=\"12\" height=\"10\" rx=\"3\"/><polyline points=\"9 7 9 2 15 2 15 7\"/><polyline points=\"9 17 9 22 15 22 15 17\"/><line x1=\"12\" y1=\"10\" x2=\"12\" y2=\"12\"/><line x1=\"12\" y1=\"12\" x2=\"14\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-256",
+    "title": "Server Tower Rack",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "server, database, hosting, rack, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"8\" rx=\"2\"/><rect x=\"2\" y=\"14\" width=\"20\" height=\"8\" rx=\"2\"/><line x1=\"6\" y1=\"6\" x2=\"6.01\" y2=\"6\"/><line x1=\"6\" y1=\"18\" x2=\"6.01\" y2=\"18\"/></svg>"
+  },
+  {
+    "id": "ui-btn-257",
+    "title": "Hard Drive Disk HDD",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "hdd, storage, disk, memory, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"22\" y1=\"12\" x2=\"2\" y2=\"12\"/><path d=\"M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\"/><line x1=\"6\" y1=\"16\" x2=\"6.01\" y2=\"16\"/><line x1=\"10\" y1=\"16\" x2=\"10.01\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-258",
+    "title": "CPU Microchip Processor",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cpu, processor, chip, hardware, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><rect x=\"9\" y=\"9\" width=\"6\" height=\"6\"/><line x1=\"9\" y1=\"1\" x2=\"9\" y2=\"4\"/><line x1=\"15\" y1=\"1\" x2=\"15\" y2=\"4\"/><line x1=\"9\" y1=\"20\" x2=\"9\" y2=\"23\"/><line x1=\"15\" y1=\"20\" x2=\"15\" y2=\"23\"/><line x1=\"20\" y1=\"9\" x2=\"23\" y2=\"9\"/><line x1=\"20\" y1=\"15\" x2=\"23\" y2=\"15\"/><line x1=\"1\" y1=\"9\" x2=\"4\" y2=\"9\"/><line x1=\"1\" y1=\"15\" x2=\"4\" y2=\"15\"/></svg>"
+  },
+  {
+    "id": "ui-btn-259",
+    "title": "Wi-Fi Signal 3-Bars",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "wifi, internet, wireless, signal, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12.55a11 11 0 0 1 14.08 0\"/><path d=\"M1.42 9a16 16 0 0 1 21.16 0\"/><path d=\"M8.53 16.11a6 6 0 0 1 6.95 0\"/><line x1=\"12\" y1=\"20\" x2=\"12.01\" y2=\"20\"/></svg>"
+  },
+  {
+    "id": "ui-btn-260",
+    "title": "Wi-Fi Signal Off",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "wifi, offline, disconnect, nosignal, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"1\" y1=\"1\" x2=\"23\" y2=\"23\"/><path d=\"M16.72 11.06A10.94 10.94 0 0 1 19 12.55\"/><path d=\"M5 12.55a10.94 10.94 0 0 1 5.17-2.39\"/><path d=\"M10.71 5.05A16 16 0 0 1 22.58 9\"/><path d=\"M1.42 9a15.91 15.91 0 0 1 4.7-2.88\"/><path d=\"M8.53 16.11a6 6 0 0 1 6.95 0\"/><line x1=\"12\" y1=\"20\" x2=\"12.01\" y2=\"20\"/></svg>"
+  },
+  {
+    "id": "ui-btn-261",
+    "title": "Bluetooth Wireless Logo",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bluetooth, wireless, connect, sync, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-262",
+    "title": "Battery Full 100",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "battery, full, charge, power, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><line x1=\"23\" y1=\"10\" x2=\"23\" y2=\"14\"/><rect x=\"3\" y=\"8\" width=\"14\" height=\"8\" rx=\"1\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-263",
+    "title": "Battery Medium 50",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "battery, medium, half, power, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><line x1=\"23\" y1=\"10\" x2=\"23\" y2=\"14\"/><rect x=\"3\" y=\"8\" width=\"7\" height=\"8\" rx=\"1\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-264",
+    "title": "Battery Low Alert",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "battery, low, dead, empty, alert, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><line x1=\"23\" y1=\"10\" x2=\"23\" y2=\"14\"/><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"14\"/></svg>"
+  },
+  {
+    "id": "ui-btn-265",
+    "title": "Battery Charging Bolt",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "battery, charging, bolt, energy, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"6\" width=\"18\" height=\"12\" rx=\"2\"/><line x1=\"23\" y1=\"10\" x2=\"23\" y2=\"14\"/><polyline points=\"11 8 9 12 12 12 10 16 14 11 11 11 13 8\"/></svg>"
+  },
+  {
+    "id": "ui-btn-266",
+    "title": "Electrical Wall Plug",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "plug, power, electric, cord, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22v-5\"/><path d=\"M9 8V2\"/><path d=\"M15 8V2\"/><path d=\"M18 8H6a4 4 0 0 0 4 4v5h4v-5a4 4 0 0 0 4-4z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-267",
+    "title": "USB Drive Flash Key",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "usb, flash, memory, stick, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"8\" width=\"8\" height=\"14\" rx=\"2\"/><line x1=\"10\" y1=\"2\" x2=\"14\" y2=\"2\"/><rect x=\"9\" y=\"4\" width=\"6\" height=\"4\"/><line x1=\"11\" y1=\"5\" x2=\"11\" y2=\"6\"/><line x1=\"13\" y1=\"5\" x2=\"13\" y2=\"6\"/></svg>"
+  },
+  {
+    "id": "ui-btn-268",
+    "title": "Computer Mouse Click",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "mouse, click, computer, pointer, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"3\" width=\"12\" height=\"18\" rx=\"6\"/><line x1=\"12\" y1=\"7\" x2=\"12\" y2=\"11\"/></svg>"
+  },
+  {
+    "id": "ui-btn-269",
+    "title": "Mechanical Keyboard",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "keyboard, typing, keys, input, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><line x1=\"6\" y1=\"8\" x2=\"6.01\" y2=\"8\"/><line x1=\"10\" y1=\"8\" x2=\"10.01\" y2=\"8\"/><line x1=\"14\" y1=\"8\" x2=\"14.01\" y2=\"8\"/><line x1=\"18\" y1=\"8\" x2=\"18.01\" y2=\"8\"/><line x1=\"6\" y1=\"12\" x2=\"6.01\" y2=\"12\"/><line x1=\"10\" y1=\"12\" x2=\"10.01\" y2=\"12\"/><line x1=\"14\" y1=\"12\" x2=\"14.01\" y2=\"12\"/><line x1=\"18\" y1=\"12\" x2=\"18.01\" y2=\"12\"/><line x1=\"7\" y1=\"16\" x2=\"17\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-270",
+    "title": "Printer Office Paper",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "printer, print, document, paper, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"6 9 6 2 18 2 18 9\"/><path d=\"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2\"/><rect x=\"6\" y=\"14\" width=\"12\" height=\"8\"/></svg>"
+  },
+  {
+    "id": "ui-btn-271",
+    "title": "Webcam Video Lens",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "webcam, video, streaming, conference, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"10\" r=\"8\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/><line x1=\"7\" y1=\"22\" x2=\"17\" y2=\"22\"/><line x1=\"12\" y1=\"18\" x2=\"12\" y2=\"22\"/></svg>"
+  },
+  {
+    "id": "ui-btn-272",
+    "title": "Gamepad Video Game",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "gamepad, controller, console, gaming, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"6\" y1=\"12\" x2=\"10\" y2=\"12\"/><line x1=\"8\" y1=\"10\" x2=\"8\" y2=\"14\"/><line x1=\"15\" y1=\"13\" x2=\"15.01\" y2=\"13\"/><line x1=\"18\" y1=\"11\" x2=\"18.01\" y2=\"11\"/><rect x=\"2\" y=\"6\" width=\"20\" height=\"12\" rx=\"6\"/></svg>"
+  },
+  {
+    "id": "ui-btn-273",
+    "title": "Joystick Arcade Stick",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "joystick, arcade, retro, games, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2z\"/><circle cx=\"12\" cy=\"5\" r=\"3\"/><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"13\"/></svg>"
+  },
+  {
+    "id": "ui-btn-274",
+    "title": "VR Headset Goggles",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "vr, virtualreality, meta, headset, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"10\" rx=\"3\"/><circle cx=\"8.5\" cy=\"12\" r=\"2.5\"/><circle cx=\"15.5\" cy=\"12\" r=\"2.5\"/><line x1=\"11\" y1=\"7\" x2=\"13\" y2=\"7\"/></svg>"
+  },
+  {
+    "id": "ui-btn-275",
+    "title": "Drone Quadcopter Flight",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "drone, quadcopter, aerial, fly, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"2\"/><line x1=\"10.5\" y1=\"10.5\" x2=\"6\" y2=\"6\"/><line x1=\"13.5\" y1=\"10.5\" x2=\"18\" y2=\"6\"/><line x1=\"10.5\" y1=\"13.5\" x2=\"6\" y2=\"18\"/><line x1=\"13.5\" y1=\"13.5\" x2=\"18\" y2=\"18\"/><circle cx=\"5\" cy=\"5\" r=\"2\"/><circle cx=\"19\" cy=\"5\" r=\"2\"/><circle cx=\"5\" cy=\"19\" r=\"2\"/><circle cx=\"19\" cy=\"19\" r=\"2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-276",
+    "title": "Security CCTV Camera",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cctv, security, camera, surveillance, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 10l13-6 4 9-13 6z\"/><circle cx=\"17\" cy=\"12\" r=\"2\"/><path d=\"M5 16l-3 6\"/><line x1=\"1\" y1=\"22\" x2=\"6\" y2=\"22\"/></svg>"
+  },
+  {
+    "id": "ui-btn-277",
+    "title": "Satellite Dish Antenna",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "satellite, dish, radar, transmission, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 10a10 10 0 0 0 10 10l-2-2\"/><path d=\"M17 17l4 4\"/><line x1=\"19\" y1=\"21\" x2=\"21\" y2=\"19\"/><circle cx=\"7\" cy=\"7\" r=\"2\"/><line x1=\"8.5\" y1=\"8.5\" x2=\"14\" y2=\"14\"/></svg>"
+  },
+  {
+    "id": "ui-btn-278",
+    "title": "MicroSD Memory Card",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "microsd, memory, sdcard, storage, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3h8l4 4v14H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><line x1=\"8\" y1=\"6\" x2=\"8\" y2=\"8\"/><line x1=\"11\" y1=\"6\" x2=\"11\" y2=\"8\"/><line x1=\"14\" y1=\"8\" x2=\"14\" y2=\"10\"/></svg>"
+  },
+  {
+    "id": "ui-btn-279",
+    "title": "SIM Card Mobile Telco",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "sim, simcard, cellular, mobile, network, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 3h8l4 4v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><rect x=\"8\" y=\"11\" width=\"8\" height=\"8\" rx=\"1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-280",
+    "title": "USB-C Cable Port",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "usbc, cable, connector, charging, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"9\" width=\"14\" height=\"6\" rx=\"3\"/><circle cx=\"9\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><circle cx=\"15\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><line x1=\"11\" y1=\"12\" x2=\"13\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-281",
+    "title": "Radio Transistor Classic",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "radio, fm, music, antique, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"8\" width=\"18\" height=\"13\" rx=\"2\"/><circle cx=\"8\" cy=\"15\" r=\"3\"/><line x1=\"14\" y1=\"13\" x2=\"18\" y2=\"13\"/><line x1=\"14\" y1=\"17\" x2=\"18\" y2=\"17\"/><polyline points=\"5 8 5 3 19 3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-282",
+    "title": "Projector Cinema Beam",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "projector, cinema, beam, theater, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"8\" width=\"16\" height=\"8\" rx=\"2\"/><circle cx=\"14\" cy=\"12\" r=\"2\"/><polygon points=\"18 10 22 7 22 17 18 14\"/><line x1=\"6\" y1=\"16\" x2=\"6\" y2=\"19\"/><line x1=\"14\" y1=\"16\" x2=\"14\" y2=\"19\"/></svg>"
+  },
+  {
+    "id": "ui-btn-283",
+    "title": "Scanner Bed Document",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "scanner, copy, photocopy, digitize, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"14\" width=\"18\" height=\"7\" rx=\"2\"/><path d=\"M5 14V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v9\"/><line x1=\"7\" y1=\"11\" x2=\"17\" y2=\"11\"/></svg>"
+  },
+  {
+    "id": "ui-btn-284",
+    "title": "Drawing Tablet Stylus",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "tablet, stylus, pen, drawing, artist, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><line x1=\"19\" y1=\"4\" x2=\"21\" y2=\"6\"/><line x1=\"21\" y1=\"6\" x2=\"19\" y2=\"16\"/><line x1=\"19\" y1=\"16\" x2=\"18\" y2=\"18\"/></svg>"
+  },
+  {
+    "id": "ui-btn-285",
+    "title": "Barcode Scanner Laser",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "scanner, barcode, pos, supermarket, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h4v4H4z\"/><path d=\"M16 4h4v4h-4z\"/><path d=\"M4 16h4v4H4z\"/><line x1=\"2\" y1=\"12\" x2=\"22\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-286",
+    "title": "NFC Contactless Wave",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "nfc, contactless, tap, payment, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 8.32a7.43 7.43 0 0 1 0 7.36\"/><path d=\"M9.46 6.21a10.89 10.89 0 0 1 0 11.58\"/><path d=\"M12.91 4.1a14.36 14.36 0 0 1 0 15.8\"/><rect x=\"15\" y=\"5\" width=\"5\" height=\"14\" rx=\"1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-287",
+    "title": "Cloud Computing Server",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cloud, compute, server, hosting, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z\"/><line x1=\"8\" y1=\"15\" x2=\"16\" y2=\"15\"/><line x1=\"8\" y1=\"18\" x2=\"12\" y2=\"18\"/></svg>"
+  },
+  {
+    "id": "ui-btn-288",
+    "title": "Cloud Upload Backup",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cloud, upload, backup, push, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 16l-4-4-4 4\"/><path d=\"M12 12v9\"/><path d=\"M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-289",
+    "title": "Cloud Download Restore",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cloud, download, restore, get, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 17l4 4 4-4\"/><path d=\"M12 12v9\"/><path d=\"M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-290",
+    "title": "Database Storage Table",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "database, sql, storage, data, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.66-4 3-9 3s-9-1.34-9-3\"/><path d=\"M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-291",
+    "title": "Network Switch Hub",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "switch, router, hub, network, lan, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"12\" rx=\"2\"/><circle cx=\"6\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><circle cx=\"10\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><circle cx=\"14\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><circle cx=\"18\" cy=\"12\" r=\"1\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-292",
+    "title": "Ethernet Port RJ45",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ethernet, lan, rj45, network, cable, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><polyline points=\"8 16 8 13 10 13 10 11 14 11 14 13 16 13 16 16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-293",
+    "title": "Smart Light Bulb IoT",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bulb, smart, iot, home, light, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 18h6\"/><path d=\"M10 22h4\"/><path d=\"M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .5 2.5 1.5 3.5.76.76 1.23 1.52 1.41 2.5z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-294",
+    "title": "Thermostat Smart Dial",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "thermostat, dial, temp, iot, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><line x1=\"12\" y1=\"7\" x2=\"12\" y2=\"9\"/><line x1=\"17\" y1=\"12\" x2=\"15\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-295",
+    "title": "Smart Plug IoT Socket",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "smartplug, socket, outlet, electric, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><line x1=\"8\" y1=\"10\" x2=\"8\" y2=\"13\"/><line x1=\"16\" y1=\"10\" x2=\"16\" y2=\"13\"/><circle cx=\"12\" cy=\"16\" r=\"1\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-296",
+    "title": "Fingerprint Sensor Touch",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "fingerprint, biometric, touchid, scan, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12C2 6.5 6.5 2 12 2a10 10 0 0 1 8 4\"/><path d=\"M5 19.5C5.5 18 6 15 6 12c0-3.3 2.7-6 6-6 2.5 0 4.7 1.6 5.6 3.8\"/><path d=\"M12 10a2 2 0 0 0-2 2c0 2.5-1 5-2 7\"/><path d=\"M14 13a4 4 0 0 1-1 3c-.5 1-1.5 2-1.5 3.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-297",
+    "title": "Face ID Facial Scan",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "faceid, facial, unlock, scan, biometric, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3\"/><line x1=\"9\" y1=\"9\" x2=\"9.01\" y2=\"9\"/><line x1=\"15\" y1=\"9\" x2=\"15.01\" y2=\"9\"/><path d=\"M10 13a2 2 0 0 0 4 0\"/><line x1=\"12\" y1=\"11\" x2=\"12\" y2=\"13\"/></svg>"
+  },
+  {
+    "id": "ui-btn-298",
+    "title": "Retina Eye Scanner",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "retina, eye, scan, biometric, security, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><circle cx=\"12\" cy=\"12\" r=\"7\"/><path d=\"M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z\"/><line x1=\"12\" y1=\"1\" x2=\"12\" y2=\"3\"/><line x1=\"12\" y1=\"21\" x2=\"12\" y2=\"23\"/></svg>"
+  },
+  {
+    "id": "ui-btn-299",
+    "title": "Audio Waveform Mic Level",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "audio, waveform, voice, level, eq, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"2\" y1=\"12\" x2=\"2\" y2=\"12\"/><line x1=\"6\" y1=\"8\" x2=\"6\" y2=\"16\"/><line x1=\"10\" y1=\"4\" x2=\"10\" y2=\"20\"/><line x1=\"14\" y1=\"7\" x2=\"14\" y2=\"17\"/><line x1=\"18\" y1=\"9\" x2=\"18\" y2=\"15\"/><line x1=\"22\" y1=\"12\" x2=\"22\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-300",
+    "title": "Smart Speaker Echo Dot",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "speaker, alexa, assistant, audio, iot, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"7\" rx=\"8\" ry=\"3\"/><path d=\"M4 7v10c0 1.66 3.58 3 8 3s8-1.34 8-3V7\"/><circle cx=\"12\" cy=\"7\" r=\"1.5\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-301",
+    "title": "Shopping Cart Empty",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cart, shopping, store, buy, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"21\" r=\"1\"/><circle cx=\"20\" cy=\"21\" r=\"1\"/><path d=\"M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6\"/></svg>"
+  },
+  {
+    "id": "ui-btn-302",
+    "title": "Shopping Cart Plus",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cart, add, buy, store, order, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"21\" r=\"1\"/><circle cx=\"20\" cy=\"21\" r=\"1\"/><path d=\"M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6\"/><line x1=\"12\" y1=\"9\" x2=\"16\" y2=\"9\"/><line x1=\"14\" y1=\"7\" x2=\"14\" y2=\"11\"/></svg>"
+  },
+  {
+    "id": "ui-btn-303",
+    "title": "Shopping Cart Minus",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cart, remove, reduce, minus, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"21\" r=\"1\"/><circle cx=\"20\" cy=\"21\" r=\"1\"/><path d=\"M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6\"/><line x1=\"12\" y1=\"9\" x2=\"16\" y2=\"9\"/></svg>"
+  },
+  {
+    "id": "ui-btn-304",
+    "title": "Shopping Cart Checkout",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cart, checkout, pay, arrow, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"21\" r=\"1\"/><circle cx=\"20\" cy=\"21\" r=\"1\"/><path d=\"M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6\"/><polyline points=\"15 7 19 11 15 15\"/></svg>"
+  },
+  {
+    "id": "ui-btn-305",
+    "title": "Shopping Bag Classic",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bag, retail, store, shop, fashion, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z\"/><line x1=\"3\" y1=\"6\" x2=\"21\" y2=\"6\"/><path d=\"M16 10a4 4 0 0 1-8 0\"/></svg>"
+  },
+  {
+    "id": "ui-btn-306",
+    "title": "Shopping Bag Gift",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bag, gift, present, reward, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z\"/><line x1=\"3\" y1=\"6\" x2=\"21\" y2=\"6\"/><line x1=\"12\" y1=\"10\" x2=\"12\" y2=\"18\"/><line x1=\"8\" y1=\"14\" x2=\"16\" y2=\"14\"/></svg>"
+  },
+  {
+    "id": "ui-btn-307",
+    "title": "Storefront Market Shop",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "store, market, shop, local, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/><polyline points=\"9 22 9 12 15 12 15 22\"/></svg>"
+  },
+  {
+    "id": "ui-btn-308",
+    "title": "Marketplace Stall Awning",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "market, stall, boutique, booth, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 7l3-4h14l3 4\"/><path d=\"M2 7a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 2-1\"/><path d=\"M4 11v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-9\"/></svg>"
+  },
+  {
+    "id": "ui-btn-309",
+    "title": "Credit Card Swiped",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "card, credit, debit, payment, visa, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"4\" width=\"22\" height=\"16\" rx=\"2\"/><line x1=\"1\" y1=\"10\" x2=\"23\" y2=\"10\"/><line x1=\"5\" y1=\"15\" x2=\"9\" y2=\"15\"/><line x1=\"13\" y1=\"15\" x2=\"15\" y2=\"15\"/></svg>"
+  },
+  {
+    "id": "ui-btn-310",
+    "title": "Digital Wallet Pocket",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "wallet, money, cash, crypto, pay, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20 7h-7L11 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z\"/><rect x=\"15\" y=\"11\" width=\"6\" height=\"5\" rx=\"1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-311",
+    "title": "Cash Dollar Banknote",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cash, dollar, money, bill, currency, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"12\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><line x1=\"6\" y1=\"12\" x2=\"6.01\" y2=\"12\"/><line x1=\"18\" y1=\"12\" x2=\"18.01\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-312",
+    "title": "Coin Currency Gold",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "coin, gold, currency, payment, token, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><line x1=\"12\" y1=\"9\" x2=\"12\" y2=\"15\"/></svg>"
+  },
+  {
+    "id": "ui-btn-313",
+    "title": "Stack of Coins Money",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "coins, stack, savings, treasure, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"6\" rx=\"8\" ry=\"3\"/><path d=\"M4 6v5c0 1.66 3.58 3 8 3s8-1.34 8-3V6\"/><path d=\"M4 11v5c0 1.66 3.58 3 8 3s8-1.34 8-3v-5\"/><path d=\"M4 16v3c0 1.66 3.58 3 8 3s8-1.34 8-3v-3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-314",
+    "title": "Safe Vault Iron Door",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "safe, vault, bank, lock, security, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\"/><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"6\"/><line x1=\"12\" y1=\"16\" x2=\"12\" y2=\"18\"/><line x1=\"8\" y1=\"12\" x2=\"6\" y2=\"12\"/><line x1=\"16\" y1=\"12\" x2=\"18\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-315",
+    "title": "Piggy Bank Savings",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "piggy, bank, savings, invest, deposit, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M19 11c0-4-3-7-7-7-2 0-4 .8-5.3 2L3 8v3l2.5 1.5C5.8 15.5 8.7 18 12 18h1l1 3h3l-1-3h1a4 4 0 0 0 4-4v-1h-2z\"/><line x1=\"11\" y1=\"4\" x2=\"13\" y2=\"4\"/></svg>"
+  },
+  {
+    "id": "ui-btn-316",
+    "title": "Discount Percent Badge",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "discount, percent, offer, promo, sale, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"19\" y1=\"5\" x2=\"5\" y2=\"19\"/><circle cx=\"6.5\" cy=\"6.5\" r=\"2.5\"/><circle cx=\"17.5\" cy=\"17.5\" r=\"2.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-317",
+    "title": "Coupon Voucher Ticket",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "coupon, voucher, promo, ticket, discount, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 9V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v4a3 3 0 0 1 0 6v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4a3 3 0 0 1 0-6z\"/><line x1=\"9\" y1=\"7\" x2=\"9\" y2=\"17\" stroke-dasharray=\"2 2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-318",
+    "title": "Delivery Truck Van",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "truck, shipping, delivery, cargo, logistics, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"3\" width=\"15\" height=\"13\" rx=\"1\"/><polygon points=\"16 8 20 8 23 11 23 16 16 16 16 8\"/><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"/><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-319",
+    "title": "Express Shipping Flight",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "air, cargo, shipping, flight, express, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 20.5 3s-3 .5-4.5 1L12.5 8 4.3 6.2 3 7.5l6.5 4.5L7 14.5l-2.5-.5L3 15.5 6 18l2.5 3 1.5-1.5-.5-2.5 2.5-2.5 4.5 6.5z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-320",
+    "title": "Package Parcel Box",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "box, parcel, package, delivery, order, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"/><polyline points=\"3.27 6.96 12 12.01 20.73 6.96\"/><line x1=\"12\" y1=\"22.08\" x2=\"12\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-321",
+    "title": "Package Delivered Check",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "package, delivered, done, complete, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"/><polyline points=\"9 12 11 14 15 10\"/></svg>"
+  },
+  {
+    "id": "ui-btn-322",
+    "title": "Package Return Arrow",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "package, return, refund, exchange, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"/><polyline points=\"15 14 11 14 11 10\"/><path d=\"M11 14l-3-3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-323",
+    "title": "Shopping Basket Wire",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "basket, supermarket, grocery, buy, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 11h20l-3 10H5L2 11z\"/><polyline points=\"8 11 12 3 16 11\"/><line x1=\"7\" y1=\"16\" x2=\"17\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-324",
+    "title": "POS Card Terminal Machine",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "pos, terminal, swipe, card, checkout, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"2\" width=\"14\" height=\"20\" rx=\"2\"/><rect x=\"8\" y=\"5\" width=\"8\" height=\"5\"/><line x1=\"8\" y1=\"13\" x2=\"8.01\" y2=\"13\"/><line x1=\"12\" y1=\"13\" x2=\"12.01\" y2=\"13\"/><line x1=\"16\" y1=\"13\" x2=\"16.01\" y2=\"13\"/><line x1=\"8\" y1=\"16\" x2=\"8.01\" y2=\"16\"/><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"/><line x1=\"16\" y1=\"16\" x2=\"16.01\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-325",
+    "title": "Calculator Keypad Math",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "calculator, math, accounting, price, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><rect x=\"7\" y=\"5\" width=\"10\" height=\"4\"/><line x1=\"8\" y1=\"13\" x2=\"8.01\" y2=\"13\"/><line x1=\"12\" y1=\"13\" x2=\"12.01\" y2=\"13\"/><line x1=\"16\" y1=\"13\" x2=\"16.01\" y2=\"13\"/><line x1=\"8\" y1=\"17\" x2=\"8.01\" y2=\"17\"/><line x1=\"12\" y1=\"17\" x2=\"12.01\" y2=\"17\"/><line x1=\"16\" y1=\"17\" x2=\"16.01\" y2=\"17\"/></svg>"
+  },
+  {
+    "id": "ui-btn-326",
+    "title": "Balance Scales Justice",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "scales, balance, law, compare, weight, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"3\" x2=\"12\" y2=\"21\"/><polyline points=\"4 7 12 5 20 7\"/><path d=\"M1 14l3-7 3 7a3 3 0 0 1-6 0z\"/><path d=\"M17 14l3-7 3 7a3 3 0 0 1-6 0z\"/><line x1=\"8\" y1=\"21\" x2=\"16\" y2=\"21\"/></svg>"
+  },
+  {
+    "id": "ui-btn-327",
+    "title": "Currency Exchange Loop",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "exchange, currency, forex, convert, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M16 12l-4-4v3H8v2h4v3z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-328",
+    "title": "Diamond Gemstone Luxury",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "diamond, gem, luxury, jewel, vip, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"6 3 18 3 22 9 12 22 2 9 6 3\"/><line x1=\"2\" y1=\"9\" x2=\"22\" y2=\"9\"/><line x1=\"12\" y1=\"22\" x2=\"6\" y2=\"9\"/><line x1=\"12\" y1=\"22\" x2=\"18\" y2=\"9\"/></svg>"
+  },
+  {
+    "id": "ui-btn-329",
+    "title": "Gold Ingot Bullion",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "gold, ingot, bullion, wealth, asset, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"4 16 7 7 17 7 20 16 4 16\"/><line x1=\"7\" y1=\"7\" x2=\"4\" y2=\"16\"/><line x1=\"17\" y1=\"7\" x2=\"20\" y2=\"16\"/><line x1=\"4\" y1=\"16\" x2=\"6\" y2=\"19\"/><line x1=\"20\" y1=\"16\" x2=\"18\" y2=\"19\"/><line x1=\"6\" y1=\"19\" x2=\"18\" y2=\"19\"/></svg>"
+  },
+  {
+    "id": "ui-btn-330",
+    "title": "Auction Gavel Mallet",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "gavel, auction, bid, law, legal, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 13l5-5-2-2-5 5\"/><rect x=\"16\" y=\"2\" width=\"4\" height=\"8\" rx=\"1\" transform=\"rotate(45 18 6)\"/><line x1=\"2\" y1=\"22\" x2=\"8\" y2=\"22\"/></svg>"
+  },
+  {
+    "id": "ui-btn-331",
+    "title": "Price Tag Sale Percent",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "sale, tag, clearance, deal, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z\"/><line x1=\"7\" y1=\"7\" x2=\"7.01\" y2=\"7\"/><line x1=\"9\" y1=\"13\" x2=\"13\" y2=\"9\"/></svg>"
+  },
+  {
+    "id": "ui-btn-332",
+    "title": "Shopping Wishlist Bookmark",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "wishlist, heart, bookmark, save, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z\"/><path d=\"M12 7c-.5-.5-1.5 0-1.5 0s-1-.5-1.5 0c-.5.5 0 1.5 1.5 2.5 1.5-1 2-2 1.5-2.5z\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-333",
+    "title": "Secure Payment Padlock",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "payment, secure, ssl, encrypted, checkout, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"11\" width=\"18\" height=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/><circle cx=\"12\" cy=\"16.5\" r=\"1.5\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-334",
+    "title": "Fast Shipping Lightning",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "express, shipping, fast, instant, prime, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"3\" width=\"15\" height=\"13\" rx=\"1\"/><polygon points=\"16 8 20 8 23 11 23 16 16 16 16 8\"/><polygon points=\"8 7 5 11 7 11 6 15 10 10 8 10 8 7\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-335",
+    "title": "Loyalty Gift Box Bow",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "gift, present, loyalty, reward, bonus, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"20 12 20 22 4 22 4 12\"/><rect x=\"2\" y=\"7\" width=\"20\" height=\"5\"/><line x1=\"12\" y1=\"22\" x2=\"12\" y2=\"7\"/><path d=\"M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z\"/><path d=\"M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-336",
+    "title": "Order Tracking Map Pin",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "tracking, order, map, pin, delivery, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-337",
+    "title": "In Stock Available Check",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "instock, available, check, inventory, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"8 12 11 15 16 9\"/></svg>"
+  },
+  {
+    "id": "ui-btn-338",
+    "title": "Out of Stock Cross",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "outofstock, soldout, unavailable, error, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"8\" y1=\"8\" x2=\"16\" y2=\"16\"/><line x1=\"16\" y1=\"8\" x2=\"8\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-339",
+    "title": "Wholesale Pallet Box",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "wholesale, pallet, b2b, inventory, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"12\" rx=\"1\"/><line x1=\"2\" y1=\"20\" x2=\"22\" y2=\"20\"/><line x1=\"6\" y1=\"16\" x2=\"6\" y2=\"20\"/><line x1=\"12\" y1=\"16\" x2=\"12\" y2=\"20\"/><line x1=\"18\" y1=\"16\" x2=\"18\" y2=\"20\"/></svg>"
+  },
+  {
+    "id": "ui-btn-340",
+    "title": "Free Delivery Tag",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "free, shipping, delivery, promo, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 12h8l2 8H4z\"/><text x=\"12\" y=\"16\" font-size=\"6\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"currentColor\">FREE</text></svg>"
+  },
+  {
+    "id": "ui-btn-341",
+    "title": "Money Bag Sack Wealth",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "moneybag, sack, cash, investor, funding, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M19 14c0 4.42-3.13 8-7 8s-7-3.58-7-8c0-3 1.5-5 3-7h8c1.5 2 3 4 3 7z\"/><path d=\"M9 7l1-4h4l1 4\"/><circle cx=\"12\" cy=\"14\" r=\"2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-342",
+    "title": "Cash Back Arrow Refund",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cashback, refund, return, money, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M16 12H8m0 0l3-3m-3 3l3 3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-343",
+    "title": "Crypto Bitcoin Token",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bitcoin, btc, crypto, blockchain, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9 8h4.5a2.5 2.5 0 0 1 0 5H9m0 0h5a2.5 2.5 0 0 1 0 5H9m0-10v10m2-12v2m2-2v2m-2 10v2m2-2v2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-344",
+    "title": "Ethereum Crypto Diamond",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ethereum, eth, web3, crypto, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"12 2 4.5 12.5 12 16 19.5 12.5 12 2\"/><polygon points=\"12 16 4.5 12.5 12 22 19.5 12.5 12 16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-345",
+    "title": "Wallet Seed Keyphrase",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "seed, phrase, key, recovery, wallet, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><circle cx=\"8\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\"/><circle cx=\"16\" cy=\"12\" r=\"1\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-346",
+    "title": "Invoice Statement Bill",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "invoice, bill, accounting, statement, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16l3-1.5 3 1.5 3-1.5 3 1.5 3-1.5 3 1.5V8z\"/><polyline points=\"14 2 14 8 20 8\"/><line x1=\"8\" y1=\"12\" x2=\"16\" y2=\"12\"/><line x1=\"8\" y1=\"16\" x2=\"12\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-347",
+    "title": "Sales Target Bullseye",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "target, kpi, sales, goal, achieve, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-348",
+    "title": "Shopping Mall Plaza",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "mall, plaza, commerce, department, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><line x1=\"9\" y1=\"22\" x2=\"9\" y2=\"18\"/><line x1=\"15\" y1=\"22\" x2=\"15\" y2=\"18\"/><line x1=\"9\" y1=\"18\" x2=\"15\" y2=\"18\"/><rect x=\"7\" y=\"6\" width=\"3\" height=\"3\"/><rect x=\"14\" y=\"6\" width=\"3\" height=\"3\"/><rect x=\"7\" y=\"12\" width=\"3\" height=\"3\"/><rect x=\"14\" y=\"12\" width=\"3\" height=\"3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-349",
+    "title": "Payment Verified Shield",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "payment, secure, verified, seal, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2L4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5l-8-3z\"/><polyline points=\"9 12 11 14 15 10\"/></svg>"
+  },
+  {
+    "id": "ui-btn-350",
+    "title": "Price Filter Slider",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "price, filter, budget, range, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"4\" y1=\"12\" x2=\"20\" y2=\"12\"/><circle cx=\"8\" cy=\"12\" r=\"3\" fill=\"currentColor\"/><circle cx=\"16\" cy=\"12\" r=\"3\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-351",
+    "title": "Play Button Triangle",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "play, media, video, start, player, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"5 3 19 12 5 21 5 3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-352",
+    "title": "Play Button Circle Solid",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "play, circle, video, player, solid, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-353",
+    "title": "Pause Button Double Bar",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "pause, media, player, halt, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"4\" width=\"4\" height=\"16\"/><rect x=\"14\" y=\"4\" width=\"4\" height=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-354",
+    "title": "Pause Button Circle Solid",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "pause, circle, media, player, solid, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-355",
+    "title": "Stop Button Square",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "stop, square, player, halt, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-356",
+    "title": "Fast Forward 2x",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "fastforward, forward, speed, 2x, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"13 19 22 12 13 5 13 19\"/><polygon points=\"2 19 11 12 2 5 2 19\"/></svg>"
+  },
+  {
+    "id": "ui-btn-357",
+    "title": "Rewind Back 2x",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "rewind, back, replay, reverse, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 19 2 12 11 5 11 19\"/><polygon points=\"22 19 13 12 22 5 22 19\"/></svg>"
+  },
+  {
+    "id": "ui-btn-358",
+    "title": "Skip Next Track",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "skip, next, track, song, media, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"5 4 15 12 5 20 5 4\"/><line x1=\"19\" y1=\"5\" x2=\"19\" y2=\"19\"/></svg>"
+  },
+  {
+    "id": "ui-btn-359",
+    "title": "Skip Previous Track",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "skip, previous, track, song, prev, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"19 20 9 12 19 4 19 20\"/><line x1=\"5\" y1=\"19\" x2=\"5\" y2=\"5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-360",
+    "title": "Record Red Dot Circle",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "record, rec, capture, audio, video, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-361",
+    "title": "Volume Mute Silent",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "volume, mute, silent, quiet, sound, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><line x1=\"23\" y1=\"9\" x2=\"17\" y2=\"15\"/><line x1=\"17\" y1=\"9\" x2=\"23\" y2=\"15\"/></svg>"
+  },
+  {
+    "id": "ui-btn-362",
+    "title": "Volume Low 1 Bar",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "volume, low, quiet, sound, speaker, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M15.54 8.46a5 5 0 0 1 0 7.07\"/></svg>"
+  },
+  {
+    "id": "ui-btn-363",
+    "title": "Volume High Loud",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "volume, high, loud, speaker, max, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"11 5 6 9 2 9 2 15 6 15 11 19 11 5\"/><path d=\"M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07\"/></svg>"
+  },
+  {
+    "id": "ui-btn-364",
+    "title": "Headphones Over Ear",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "headphones, music, audio, listen, sound, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18v-6a9 9 0 0 1 18 0v6\"/><path d=\"M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-365",
+    "title": "Earbuds In Ear TWS",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "earbuds, airpods, tws, bluetooth, music, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8\" cy=\"8\" r=\"4\"/><path d=\"M8 12v7a1.5 1.5 0 0 0 3 0v-5\"/><circle cx=\"16\" cy=\"8\" r=\"4\"/><path d=\"M16 12v7a1.5 1.5 0 0 1-3 0v-5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-366",
+    "title": "Vinyl Record Turntable",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "vinyl, record, lp, dj, vintage, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-367",
+    "title": "Compact Disc CD Media",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cd, dvd, disc, media, optical, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-368",
+    "title": "Musical Note Single",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "music, note, melody, song, audio, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 18V5l12-2v13\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-369",
+    "title": "Double Eighth Melody",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "music, melody, notes, symphony, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 18V5l10-2v13\"/><circle cx=\"6\" cy=\"18\" r=\"3\" fill=\"currentColor\"/><circle cx=\"16\" cy=\"16\" r=\"3\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-370",
+    "title": "Guitar Acoustic Music",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "guitar, acoustic, strings, rock, music, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 6l4-4 2 2-4 4\"/><circle cx=\"8\" cy=\"16\" r=\"5\"/><circle cx=\"8\" cy=\"16\" r=\"1.5\"/><line x1=\"12\" y1=\"12\" x2=\"16\" y2=\"8\"/></svg>"
+  },
+  {
+    "id": "ui-btn-371",
+    "title": "Piano Keyboard Synth",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "piano, synth, keys, midi, music, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/><line x1=\"6\" y1=\"5\" x2=\"6\" y2=\"19\"/><line x1=\"10\" y1=\"5\" x2=\"10\" y2=\"19\"/><line x1=\"14\" y1=\"5\" x2=\"14\" y2=\"19\"/><line x1=\"18\" y1=\"5\" x2=\"18\" y2=\"19\"/><rect x=\"5\" y=\"5\" width=\"2\" height=\"9\" fill=\"currentColor\"/><rect x=\"9\" y=\"5\" width=\"2\" height=\"9\" fill=\"currentColor\"/><rect x=\"13\" y=\"5\" width=\"2\" height=\"9\" fill=\"currentColor\"/><rect x=\"17\" y=\"5\" width=\"2\" height=\"9\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-372",
+    "title": "Camera Shutter Aperture",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "camera, shutter, aperture, photo, lens, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"14.31\" y1=\"8\" x2=\"20.05\" y2=\"17.94\"/><line x1=\"9.69\" y1=\"8\" x2=\"21.17\" y2=\"8\"/><line x1=\"7.38\" y1=\"12\" x2=\"13.12\" y2=\"2.06\"/><line x1=\"9.69\" y1=\"16\" x2=\"3.95\" y2=\"6.06\"/><line x1=\"14.31\" y1=\"16\" x2=\"2.83\" y2=\"16\"/><line x1=\"16.62\" y1=\"12\" x2=\"10.88\" y2=\"21.94\"/></svg>"
+  },
+  {
+    "id": "ui-btn-373",
+    "title": "Camera Flash Strobe",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "flash, camera, lightning, photo, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-374",
+    "title": "Camera Front Selfie",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "camera, selfie, front, photo, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/><path d=\"M12 9a4 4 0 0 1 3 3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-375",
+    "title": "Movie Film Strip Reel",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "film, cinema, movie, reel, video, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"2.18\" ry=\"2.18\"/><line x1=\"7\" y1=\"2\" x2=\"7\" y2=\"22\"/><line x1=\"17\" y1=\"2\" x2=\"17\" y2=\"22\"/><line x1=\"2\" y1=\"12\" x2=\"22\" y2=\"12\"/><line x1=\"2\" y1=\"7\" x2=\"7\" y2=\"7\"/><line x1=\"2\" y1=\"17\" x2=\"7\" y2=\"17\"/><line x1=\"17\" y1=\"17\" x2=\"22\" y2=\"17\"/><line x1=\"17\" y1=\"7\" x2=\"22\" y2=\"7\"/></svg>"
+  },
+  {
+    "id": "ui-btn-376",
+    "title": "Clapperboard Director Slate",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "clapperboard, movie, film, studio, take, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"8\" width=\"20\" height=\"13\" rx=\"2\"/><path d=\"M2 8l3-5h14l3 5\"/><line x1=\"6\" y1=\"3\" x2=\"9\" y2=\"8\"/><line x1=\"11\" y1=\"3\" x2=\"14\" y2=\"8\"/><line x1=\"16\" y1=\"3\" x2=\"19\" y2=\"8\"/></svg>"
+  },
+  {
+    "id": "ui-btn-377",
+    "title": "Cinema Popcorn Bucket",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "popcorn, cinema, snacks, movie, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9l2 12h8l2-12H6z\"/><path d=\"M6 9a3 3 0 0 1 4-2 3 3 0 0 1 4 0 3 3 0 0 1 4 2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-378",
+    "title": "Cinema Ticket Stub",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ticket, cinema, movie, coupon, pass, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 9a3 3 0 0 1 0 6v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a3 3 0 0 1 0-6V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z\"/><line x1=\"13\" y1=\"3\" x2=\"13\" y2=\"21\" stroke-dasharray=\"2 2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-379",
+    "title": "Video 4K Ultra HD",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "4k, ultra, hd, resolution, video, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><text x=\"5\" y=\"15\" font-size=\"7\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"currentColor\">4K</text></svg>"
+  },
+  {
+    "id": "ui-btn-380",
+    "title": "Closed Captions CC",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cc, subtitles, captions, video, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/><text x=\"6\" y=\"15\" font-size=\"7\" font-family=\"sans-serif\" font-weight=\"bold\" fill=\"currentColor\">CC</text></svg>"
+  },
+  {
+    "id": "ui-btn-381",
+    "title": "Picture Landscape Photo",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "image, photo, landscape, picture, media, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><polyline points=\"21 15 16 10 5 21\"/></svg>"
+  },
+  {
+    "id": "ui-btn-382",
+    "title": "Picture Burst Mode",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "burst, multiple, photos, continuous, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"6\" width=\"15\" height=\"15\" rx=\"2\"/><path d=\"M4 17H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-383",
+    "title": "HDR High Dynamic Range",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "hdr, photo, dynamic, contrast, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"12\" r=\"5\"/><circle cx=\"15\" cy=\"12\" r=\"5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-384",
+    "title": "Panorama Wide Angle",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "panorama, wide, landscape, photo, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"12\" rx=\"2\"/><polyline points=\"22 13 18 9 12 15 8 11 2 17\"/></svg>"
+  },
+  {
+    "id": "ui-btn-385",
+    "title": "Aspect Ratio 16:9",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "aspect, ratio, 169, widescreen, format, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/><polyline points=\"6 9 9 9 9 6\"/><polyline points=\"18 15 15 15 15 18\"/></svg>"
+  },
+  {
+    "id": "ui-btn-386",
+    "title": "Night Mode Crescent Moon",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "moon, night, darkmode, photo, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-387",
+    "title": "Portrait Bokeh Blur",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "portrait, bokeh, blur, depth, lens, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"9\" r=\"4\"/><path d=\"M5 21v-2a7 7 0 0 1 14 0v2\"/><circle cx=\"4\" cy=\"5\" r=\"1\" stroke-dasharray=\"1 1\"/><circle cx=\"20\" cy=\"7\" r=\"1\" stroke-dasharray=\"1 1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-388",
+    "title": "Audio Equalizer Bars",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "equalizer, eq, bars, sound, music, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"4\" y1=\"20\" x2=\"4\" y2=\"10\"/><line x1=\"8\" y1=\"20\" x2=\"8\" y2=\"4\"/><line x1=\"12\" y1=\"20\" x2=\"12\" y2=\"14\"/><line x1=\"16\" y1=\"20\" x2=\"16\" y2=\"8\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-389",
+    "title": "Radio Frequency Dial",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "radio, frequency, tuner, dial, am, fm, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" y1=\"6\" x2=\"12\" y2=\"12\"/><line x1=\"12\" y1=\"12\" x2=\"16\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-390",
+    "title": "Stage Spotlight Beam",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "spotlight, beam, stage, theatre, light, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"12 2 4 22 20 22 12 2\"/><circle cx=\"12\" cy=\"22\" rx=\"8\" ry=\"2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-391",
+    "title": "Disco Mirror Ball",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "disco, mirror, party, dance, club, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"13\" r=\"8\"/><line x1=\"12\" y1=\"1\" x2=\"12\" y2=\"5\"/><line x1=\"4\" y1=\"13\" x2=\"20\" y2=\"13\"/><line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"21\"/></svg>"
+  },
+  {
+    "id": "ui-btn-392",
+    "title": "Boombox Retro Radio",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "boombox, cassette, 90s, radio, music, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"8\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"7\" cy=\"15\" r=\"3\"/><circle cx=\"17\" cy=\"15\" r=\"3\"/><path d=\"M5 8V4h14v4\"/></svg>"
+  },
+  {
+    "id": "ui-btn-393",
+    "title": "Gramophone Horn Player",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "gramophone, vintage, horn, vinyl, music, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"17\" width=\"14\" height=\"5\" rx=\"1\"/><polygon points=\"8 17 18 5 22 9 12 17\"/><circle cx=\"12\" cy=\"17\" r=\"1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-394",
+    "title": "Saxophone Jazz Brass",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "saxophone, jazz, brass, music, instrument, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 2v10a4 4 0 0 0 8 0V8\"/><circle cx=\"10\" cy=\"18\" r=\"3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-395",
+    "title": "Drum Set Percussion",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "drum, beat, rock, percussion, snare, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"8\" rx=\"8\" ry=\"3\"/><path d=\"M4 8v8c0 1.66 3.58 3 8 3s8-1.34 8-3V8\"/><line x1=\"2\" y1=\"4\" x2=\"8\" y2=\"8\"/><line x1=\"22\" y1=\"4\" x2=\"16\" y2=\"8\"/></svg>"
+  },
+  {
+    "id": "ui-btn-396",
+    "title": "Metronome Tempo Rhythm",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "metronome, tempo, bpm, rhythm, music, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"12 3 5 21 19 21 12 3\"/><line x1=\"12\" y1=\"9\" x2=\"17\" y2=\"7\"/></svg>"
+  },
+  {
+    "id": "ui-btn-397",
+    "title": "Audio Jack 3.5mm Plug",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "aux, jack, audio, headphones, cable, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2v6\"/><rect x=\"10\" y=\"8\" width=\"4\" height=\"10\" rx=\"1\"/><line x1=\"12\" y1=\"18\" x2=\"12\" y2=\"22\"/></svg>"
+  },
+  {
+    "id": "ui-btn-398",
+    "title": "Mute Speaker Solid",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "mute, speaker, silent, audio, solid, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27l4.73 4.73H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-399",
+    "title": "Sound Waves Voice Note",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "voice, note, speech, waves, whatsapp, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 6v12\"/><path d=\"M8 9v6\"/><path d=\"M4 11v2\"/><path d=\"M16 9v6\"/><path d=\"M20 11v2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-400",
+    "title": "Video Speed 1.5x Toggle",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "speed, playback, rate, video, 1x, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 15 15\"/><polyline points=\"15 9 18 12 15 15\"/></svg>"
+  },
+  {
+    "id": "ui-btn-401",
+    "title": "Padlock Closed Locked",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "padlock, lock, secure, password, safety, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"11\" width=\"18\" height=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/></svg>"
+  },
+  {
+    "id": "ui-btn-402",
+    "title": "Padlock Open Unlocked",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "unlock, open, accessible, insecure, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"11\" width=\"18\" height=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 9.9-1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-403",
+    "title": "Key Skeleton Antique",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "key, unlock, password, access, token, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"7.5\" cy=\"15.5\" r=\"4.5\"/><path d=\"M21 3l-9.9 9.9\"/><path d=\"M16.5 4.5l3 3\"/><path d=\"M14.5 6.5l2 2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-404",
+    "title": "Keycard RFID Badge Pass",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "keycard, rfid, pass, badge, nfc, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/><line x1=\"8\" y1=\"16\" x2=\"16\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-405",
+    "title": "Security Shield Outline",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "shield, protect, antivirus, guard, safety, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-406",
+    "title": "Security Shield Solid",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "shield, secure, solid, guard, defense, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-407",
+    "title": "Shield Checkmark Verified",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "shield, verified, approved, safe, secure, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/><polyline points=\"9 12 11 14 15 10\"/></svg>"
+  },
+  {
+    "id": "ui-btn-408",
+    "title": "Shield Alert Warning",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "shield, warning, threat, virus, alert, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"/><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-409",
+    "title": "Shield Cross Blocked",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "shield, blocked, banned, firewall, deny, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/><line x1=\"9.5\" y1=\"9.5\" x2=\"14.5\" y2=\"14.5\"/><line x1=\"14.5\" y1=\"9.5\" x2=\"9.5\" y2=\"14.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-410",
+    "title": "Police Siren Emergency",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "siren, emergency, alert, police, urgent, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 17h16v3H4z\"/><path d=\"M6 17a6 6 0 0 1 12 0\"/><line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"2\"/><line x1=\"4\" y1=\"7\" x2=\"6\" y2=\"9\"/><line x1=\"20\" y1=\"7\" x2=\"18\" y2=\"9\"/></svg>"
+  },
+  {
+    "id": "ui-btn-411",
+    "title": "Fire Extinguisher Safety",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "fire, safety, hazard, danger, rescue, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"10\" width=\"8\" height=\"12\" rx=\"4\"/><line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"10\"/><path d=\"M8 7h8\"/><path d=\"M14 5l4 3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-412",
+    "title": "Lifebuoy Rescue Ring",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "lifebuoy, rescue, help, support, emergency, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"4\"/><line x1=\"4.93\" y1=\"4.93\" x2=\"9.17\" y2=\"9.17\"/><line x1=\"14.83\" y1=\"14.83\" x2=\"19.07\" y2=\"19.07\"/><line x1=\"14.83\" y1=\"9.17\" x2=\"19.07\" y2=\"4.93\"/><line x1=\"4.93\" y1=\"19.07\" x2=\"9.17\" y2=\"14.83\"/></svg>"
+  },
+  {
+    "id": "ui-btn-413",
+    "title": "VPN Keyhole Secure",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "vpn, tunnel, privacy, encrypted, network, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M12 13v7m-2 0h4\"/><circle cx=\"12\" cy=\"8\" r=\"1.5\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-414",
+    "title": "Firewall Brick Defense",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "firewall, network, defense, bricks, shield, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><line x1=\"3\" y1=\"9\" x2=\"21\" y2=\"9\"/><line x1=\"3\" y1=\"15\" x2=\"21\" y2=\"15\"/><line x1=\"9\" y1=\"3\" x2=\"9\" y2=\"9\"/><line x1=\"15\" y1=\"9\" x2=\"15\" y2=\"15\"/><line x1=\"9\" y1=\"15\" x2=\"9\" y2=\"21\"/></svg>"
+  },
+  {
+    "id": "ui-btn-415",
+    "title": "Bug Software Defect",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bug, debug, defect, issue, error, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"6\" width=\"8\" height=\"12\" rx=\"4\"/><path d=\"M8 10H4m4 4H4m12-4h4m-4 4h4M9 6l-3-3m9 3l3-3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-416",
+    "title": "Code Terminal CLI",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "terminal, cli, console, developer, bash, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"4 17 10 11 4 5\"/><line x1=\"12\" y1=\"19\" x2=\"20\" y2=\"19\"/></svg>"
+  },
+  {
+    "id": "ui-btn-417",
+    "title": "Password Dots Asterisk",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "password, code, pin, secret, asterisks, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><circle cx=\"6\" cy=\"12\" r=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><circle cx=\"18\" cy=\"12\" r=\"2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-418",
+    "title": "Two Factor 2FA Device",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "2fa, auth, token, verification, security, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\"/><circle cx=\"12\" cy=\"18\" r=\"1\" fill=\"currentColor\"/><path d=\"M9 7h6v5H9z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-419",
+    "title": "Radar Sweep Scanner",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "radar, sweep, detection, sonar, scan, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><line x1=\"12\" y1=\"12\" x2=\"19\" y2=\"5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-420",
+    "title": "Microscope Lab Diagnostic",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "microscope, science, lab, inspect, test, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 18h8m-4 0v3m-5 0h14\"/><circle cx=\"12\" cy=\"7\" r=\"3\"/><line x1=\"12\" y1=\"10\" x2=\"12\" y2=\"14\"/><path d=\"M14 14a4 4 0 0 1-4 4\"/></svg>"
+  },
+  {
+    "id": "ui-btn-421",
+    "title": "Telescope Astronomy Spyglass",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "telescope, astronomy, space, stars, zoom, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"4\" y1=\"21\" x2=\"9\" y2=\"14\"/><line x1=\"15\" y1=\"21\" x2=\"10\" y2=\"14\"/><polyline points=\"10 14 17 7 21 8 20 4 16 3 9 10\"/></svg>"
+  },
+  {
+    "id": "ui-btn-422",
+    "title": "Stethoscope Medical Doctor",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "stethoscope, doctor, health, clinic, check, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4.5 3v5a4.5 4.5 0 0 0 9 0V3\"/><circle cx=\"18\" cy=\"15\" r=\"3\"/><path d=\"M9 12.5v3a4.5 4.5 0 0 0 6 4.2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-423",
+    "title": "Speedometer Gauge Dial",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "speedometer, gauge, meter, fast, performance, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2a10 10 0 0 0-10 10c0 4.4 2.9 8.2 7 9.5\"/><path d=\"M15 21.5c4.1-1.3 7-5.1 7-9.5a10 10 0 0 0-10-10\"/><circle cx=\"12\" cy=\"14\" r=\"2\"/><line x1=\"12\" y1=\"14\" x2=\"16\" y2=\"8\"/></svg>"
+  },
+  {
+    "id": "ui-btn-424",
+    "title": "Battery Health Heart",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "battery, health, life, cycle, diagnosis, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"7\" width=\"16\" height=\"12\" rx=\"2\"/><line x1=\"22\" y1=\"11\" x2=\"22\" y2=\"15\"/><path d=\"M10 10.5c-.5-.5-1.5 0-1.5 0s-1-.5-1.5 0c-.5.5 0 1.5 1.5 2.5 1.5-1 2-2 1.5-2.5z\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-425",
+    "title": "Thermometer Temperature",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "thermometer, temp, heat, climate, fever, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-426",
+    "title": "Wrench Repair Spanner",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "wrench, spanner, tool, fix, repair, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-427",
+    "title": "Screwdriver Crosshead Tool",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "screwdriver, tool, construct, repair, fix, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 2l4 4-8 8-4-4 8-8z\"/><path d=\"M6 14l-4 4 4 4 4-4-4-4z\"/><line x1=\"10\" y1=\"10\" x2=\"6\" y2=\"14\"/></svg>"
+  },
+  {
+    "id": "ui-btn-428",
+    "title": "Hammer Construction Claw",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "hammer, build, tool, carpenter, craft, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 12l-8.5 8.5a2.12 2.12 0 0 1-3-3L12 9\"/><path d=\"M14 6l6-4-1 6 3 2-6 6-4-4z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-429",
+    "title": "Maintenance Tools Crossed",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "tools, maintenance, settings, mechanic, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z\"/><line x1=\"2\" y1=\"2\" x2=\"22\" y2=\"22\"/></svg>"
+  },
+  {
+    "id": "ui-btn-430",
+    "title": "Gears Synchronize Duo",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "gears, sync, mechanism, engine, automation, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"9\" r=\"3\"/><path d=\"M14 17a3 3 0 1 0 6 0 3 3 0 0 0-6 0z\"/><path d=\"M9 4v2m0 6v2m-5-5h2m6 0h2m4 4v1m0 4v1m-3-3h1m4 0h1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-431",
+    "title": "Audit Checklist Clipboard",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "audit, compliance, check, inspect, test, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><rect x=\"8\" y=\"2\" width=\"8\" height=\"4\" rx=\"1\"/><polyline points=\"8 12 10 14 14 10\"/><line x1=\"8\" y1=\"17\" x2=\"16\" y2=\"17\"/></svg>"
+  },
+  {
+    "id": "ui-btn-432",
+    "title": "Heart Rate Pulse ECG",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ecg, pulse, health, heartbeat, vitals, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"22 12 18 12 15 21 9 3 6 12 2 12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-433",
+    "title": "Radiation Hazard Nuclear",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "radiation, nuclear, danger, warning, bio, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M12 6a6 6 0 0 1 5.2 3L14 11a2 2 0 0 0-2-1z\"/><path d=\"M17.2 15A6 6 0 0 1 12 18v-2a2 2 0 0 0 1.7-1z\"/><path d=\"M6.8 15A6 6 0 0 1 6.8 9l1.7 1a2 2 0 0 0 0 2z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-434",
+    "title": "Biohazard Warning Symbol",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "biohazard, toxic, poison, viral, danger, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"15\" cy=\"8\" r=\"3\"/><circle cx=\"12\" cy=\"16\" r=\"3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-435",
+    "title": "Alert Triangle Warning",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "warning, alert, caution, danger, attention, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z\"/><line x1=\"12\" y1=\"9\" x2=\"12\" y2=\"13\"/><line x1=\"12\" y1=\"17\" x2=\"12.01\" y2=\"17\"/></svg>"
+  },
+  {
+    "id": "ui-btn-436",
+    "title": "Alert Octagon Stop Sign",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "stop, octagon, alert, halt, forbidden, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2\"/><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"12\"/><line x1=\"12\" y1=\"16\" x2=\"12.01\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-437",
+    "title": "Help Circle Question",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "help, faq, question, support, info, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><line x1=\"12\" y1=\"17\" x2=\"12.01\" y2=\"17\"/></svg>"
+  },
+  {
+    "id": "ui-btn-438",
+    "title": "Info Circle Notice",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "info, information, tooltip, guide, notice, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"12\" y1=\"16\" x2=\"12\" y2=\"12\"/><line x1=\"12\" y1=\"8\" x2=\"12.01\" y2=\"8\"/></svg>"
+  },
+  {
+    "id": "ui-btn-439",
+    "title": "Prohibited Banned Slash",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ban, forbidden, cancel, no, denied, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"4.93\" y1=\"4.93\" x2=\"19.07\" y2=\"19.07\"/></svg>"
+  },
+  {
+    "id": "ui-btn-440",
+    "title": "Incognito Privacy Mask",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "incognito, privacy, secret, disguise, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 10a10 10 0 0 0 20 0H2z\"/><circle cx=\"7\" cy=\"15\" r=\"2.5\"/><circle cx=\"17\" cy=\"15\" r=\"2.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-441",
+    "title": "Fingerprint Scan Active",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "biometric, fingerprint, sensor, verify, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2a10 10 0 0 0-7.07 17.07\"/><path d=\"M12 6a6 6 0 0 0-4.24 10.24\"/><path d=\"M12 10a2 2 0 0 0-1.41 3.41\"/><circle cx=\"12\" cy=\"12\" r=\"1\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-442",
+    "title": "Decryption Cipher Matrix",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cipher, decrypt, crypto, matrix, key, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><polyline points=\"7 8 10 12 7 16\"/><line x1=\"13\" y1=\"16\" x2=\"17\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-443",
+    "title": "SSL Certificate Ribbon",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ssl, certificate, secure, https, medal, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"9\" r=\"6\"/><polyline points=\"8.21 13.89 7 23 12 20 17 23 15.79 13.88\"/></svg>"
+  },
+  {
+    "id": "ui-btn-444",
+    "title": "CAPTCHA Puzzle Piece",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "captcha, puzzle, verify, human, bot, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M19 11h-2a2 2 0 0 1-2-2V7a2 2 0 0 0-2-2h-2a2 2 0 0 1-2-2 2 2 0 0 0-2-2H3v6a2 2 0 0 1 2 2 2 2 0 0 0 2 2v2a2 2 0 0 1 2 2 2 2 0 0 0 2 2h2a2 2 0 0 1 2 2v2h6v-6a2 2 0 0 0 2-2 2 2 0 0 1 2-2z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-445",
+    "title": "Smart AI Sparkles Search",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ai, sparkles, smart, magic, search, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z\"/><circle cx=\"18\" cy=\"6\" r=\"1\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-446",
+    "title": "Search History Clock Lens",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "history, recent, search, time, memory, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"/><polyline points=\"11 8 11 11 13 13\"/></svg>"
+  },
+  {
+    "id": "ui-btn-447",
+    "title": "Fire Safety Flame Sensor",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "flame, heat, smoke, fire, sensor, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8.5 14.5A2.5 2.5 0 0 0 11 17c1.38 0 2.5-1.12 2.5-2.5 0-1.63-1.5-3.5-2.5-4.5-1 1-2.5 2.87-2.5 4.5z\"/><path d=\"M12 2c5 4.5 7 8 7 12a7 7 0 1 1-14 0c0-4 2-7.5 7-12z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-448",
+    "title": "Antivirus Spray Cleaner",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cleaner, disinfect, antivirus, shield, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"10\" width=\"8\" height=\"12\" rx=\"2\"/><path d=\"M12 10V6\"/><path d=\"M10 6h4\"/><path d=\"M14 6l3-3\"/><line x1=\"19\" y1=\"3\" x2=\"22\" y2=\"3\"/><line x1=\"19\" y1=\"6\" x2=\"21\" y2=\"6\"/></svg>"
+  },
+  {
+    "id": "ui-btn-449",
+    "title": "System Uptime Hourglass",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "uptime, reliability, timer, system, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 22h14\"/><path d=\"M5 2h14\"/><path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\"/><path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-450",
+    "title": "Master Server Terminal Log",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "logs, syslog, events, audit, trace, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><line x1=\"7\" y1=\"8\" x2=\"11\" y2=\"8\"/><line x1=\"7\" y1=\"12\" x2=\"17\" y2=\"12\"/><line x1=\"7\" y1=\"16\" x2=\"14\" y2=\"16\"/></svg>"
+  },
+  {
+    "id": "ui-btn-451",
+    "title": "Clock Time Watch",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "clock, time, watch, schedule, hour, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/></svg>"
+  },
+  {
+    "id": "ui-btn-452",
+    "title": "Stopwatch Sports Timer",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "stopwatch, timer, chrono, sports, race, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"14\" r=\"8\"/><line x1=\"12\" y1=\"2\" x2=\"12\" y2=\"6\"/><line x1=\"12\" y1=\"14\" x2=\"15\" y2=\"11\"/></svg>"
+  },
+  {
+    "id": "ui-btn-453",
+    "title": "Calendar Month Grid",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "calendar, date, month, schedule, event, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/></svg>"
+  },
+  {
+    "id": "ui-btn-454",
+    "title": "Calendar Checkmark Day",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "calendar, check, appointment, booked, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><line x1=\"16\" y1=\"2\" x2=\"16\" y2=\"6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"6\"/><line x1=\"3\" y1=\"10\" x2=\"21\" y2=\"10\"/><polyline points=\"9 16 11 18 15 14\"/></svg>"
+  },
+  {
+    "id": "ui-btn-455",
+    "title": "Hourglass Sand Flowing",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "hourglass, sand, time, wait, loading, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 2h14v4l-5 5 5 5v4H5v-4l5-5-5-5V2z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-456",
+    "title": "Sun Daylight Brightness",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "sun, light, day, brightness, weather, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"5\"/><line x1=\"12\" y1=\"1\" x2=\"12\" y2=\"3\"/><line x1=\"12\" y1=\"21\" x2=\"12\" y2=\"23\"/><line x1=\"4.22\" y1=\"4.22\" x2=\"5.64\" y2=\"5.64\"/><line x1=\"18.36\" y1=\"18.36\" x2=\"19.78\" y2=\"19.78\"/><line x1=\"1\" y1=\"12\" x2=\"3\" y2=\"12\"/><line x1=\"21\" y1=\"12\" x2=\"23\" y2=\"12\"/><line x1=\"4.22\" y1=\"19.78\" x2=\"5.64\" y2=\"18.36\"/><line x1=\"18.36\" y1=\"5.64\" x2=\"19.78\" y2=\"4.22\"/></svg>"
+  },
+  {
+    "id": "ui-btn-457",
+    "title": "Cloud Clean Weather",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cloud, weather, overcast, climate, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-458",
+    "title": "Cloud Rain Downpour",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "rain, drizzle, weather, monsoon, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M16 13a4 4 0 0 0-8 0\"/><path d=\"M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25\"/><line x1=\"8\" y1=\"19\" x2=\"8\" y2=\"21\"/><line x1=\"12\" y1=\"19\" x2=\"12\" y2=\"21\"/><line x1=\"16\" y1=\"19\" x2=\"16\" y2=\"21\"/></svg>"
+  },
+  {
+    "id": "ui-btn-459",
+    "title": "Cloud Lightning Storm",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "thunder, lightning, storm, weather, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M19 16.9A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25\"/><polygon points=\"13 11 9 17 12 17 11 22 17 14 13 14 13 11\"/></svg>"
+  },
+  {
+    "id": "ui-btn-460",
+    "title": "Snowflake Ice Crystal",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "snow, snowflake, winter, ice, cold, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"2\" x2=\"12\" y2=\"22\"/><line x1=\"2\" y1=\"12\" x2=\"22\" y2=\"12\"/><line x1=\"4.93\" y1=\"4.93\" x2=\"19.07\" y2=\"19.07\"/><line x1=\"19.07\" y1=\"4.93\" x2=\"4.93\" y2=\"19.07\"/><polyline points=\"10 4 12 2 14 4\"/><polyline points=\"10 20 12 22 14 20\"/><polyline points=\"4 10 2 12 4 14\"/><polyline points=\"20 10 22 12 20 14\"/></svg>"
+  },
+  {
+    "id": "ui-btn-461",
+    "title": "Wind Breeze Waves",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "wind, breeze, air, climate, draft, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9.59 4.59A2 2 0 1 1 11 8H2\"/><path d=\"M12.59 19.41A2 2 0 1 0 14 16H2\"/><path d=\"M17.73 7.73A2.5 2.5 0 1 1 19.5 12H2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-462",
+    "title": "Umbrella Rain Protection",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "umbrella, rain, protection, shelter, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2v20\"/><path d=\"M12 2a10 10 0 0 0-10 10h20a10 10 0 0 0-10-10z\"/><path d=\"M12 18a2 2 0 0 1 2 2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-463",
+    "title": "Folded Paper Map",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "map, paper, travel, route, navigation, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6\"/><line x1=\"8\" y1=\"2\" x2=\"8\" y2=\"18\"/><line x1=\"16\" y1=\"6\" x2=\"16\" y2=\"22\"/></svg>"
+  },
+  {
+    "id": "ui-btn-464",
+    "title": "Navigation Pin Drop",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "pin, location, gps, marker, place, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-465",
+    "title": "Compass Rose 4-Point",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "compass, rose, directions, nautical, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><polygon points=\"12 4 14 10 20 12 14 14 12 20 10 14 4 12 10 10 12 4\"/></svg>"
+  },
+  {
+    "id": "ui-btn-466",
+    "title": "Airplane Flight Takeoff",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "airplane, flight, takeoff, airport, trip, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 19h20M19 12l-6-8-2 1 3 7-4 2-2-1-1 1 2 2 8-4z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-467",
+    "title": "Airplane Flight Landing",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "airplane, landing, arrival, airport, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 19h20M21 15l-8-2-3 7-2-1 1-7-4-1-2 1-1-1 3-2 8 2z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-468",
+    "title": "Train Metro Locomotive",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "train, metro, subway, transit, railway, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"15\" rx=\"2\"/><line x1=\"4\" y1=\"11\" x2=\"20\" y2=\"11\"/><circle cx=\"8\" cy=\"15\" r=\"1\"/><circle cx=\"16\" cy=\"15\" r=\"1\"/><line x1=\"4\" y1=\"21\" x2=\"8\" y2=\"18\"/><line x1=\"20\" y1=\"21\" x2=\"16\" y2=\"18\"/></svg>"
+  },
+  {
+    "id": "ui-btn-469",
+    "title": "Bicycle Two Wheeler",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bicycle, bike, cycling, eco, ride, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"5.5\" cy=\"17.5\" r=\"3.5\"/><circle cx=\"18.5\" cy=\"17.5\" r=\"3.5\"/><polyline points=\"15 6 12 6 9 12 15 12 18.5 17.5\"/><polyline points=\"5.5 17.5 9 12 12 17.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-470",
+    "title": "Car Sedan Automobile",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "car, sedan, auto, drive, vehicle, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 11l2-5h10l2 5\"/><rect x=\"2\" y=\"11\" width=\"20\" height=\"7\" rx=\"2\"/><circle cx=\"6.5\" cy=\"18.5\" r=\"2.5\"/><circle cx=\"17.5\" cy=\"18.5\" r=\"2.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-471",
+    "title": "Bus Public Transit",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bus, transit, transport, schoolbus, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"3\" width=\"16\" height=\"15\" rx=\"2\"/><line x1=\"4\" y1=\"10\" x2=\"20\" y2=\"10\"/><circle cx=\"8\" cy=\"15\" r=\"1.5\"/><circle cx=\"16\" cy=\"15\" r=\"1.5\"/><line x1=\"6\" y1=\"18\" x2=\"6\" y2=\"21\"/><line x1=\"18\" y1=\"18\" x2=\"18\" y2=\"21\"/></svg>"
+  },
+  {
+    "id": "ui-btn-472",
+    "title": "Fuel Petrol Pump",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "fuel, gas, petrol, station, oil, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"12\" height=\"16\" rx=\"2\"/><line x1=\"3\" y1=\"10\" x2=\"15\" y2=\"10\"/><path d=\"M15 8h2a2 2 0 0 1 2 2v7a2 2 0 0 0 2 2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-473",
+    "title": "EV Electric Charging Station",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ev, electric, charging, car, battery, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"12\" height=\"16\" rx=\"2\"/><polyline points=\"10 7 8 11 11 11 9 15\"/><path d=\"M15 9h2a2 2 0 0 1 2 2v6a1 1 0 0 0 2 0v-3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-474",
+    "title": "Ship Marine Anchor",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "anchor, sea, marine, harbor, ship, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"3\"/><line x1=\"12\" y1=\"8\" x2=\"12\" y2=\"21\"/><path d=\"M5 12H2a10 10 0 0 0 20 0h-3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-475",
+    "title": "Hot Air Balloon Rise",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "balloon, hotair, sky, fly, adventure, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"9\" r=\"7\"/><path d=\"M7 13l3 5h4l3-5\"/><rect x=\"10\" y=\"20\" width=\"4\" height=\"3\" rx=\"1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-476",
+    "title": "Tent Camp Wilderness",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "tent, camp, wilderness, outdoor, nature, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"12 3 2 19 22 19 12 3\"/><polygon points=\"12 3 12 19 7 19 12 3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-477",
+    "title": "Campfire Bonfire Wood",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "campfire, fire, wood, scout, warm, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3s3 4 3 7a3 3 0 0 1-6 0c0-3 3-7 3-7z\"/><line x1=\"4\" y1=\"20\" x2=\"20\" y2=\"16\"/><line x1=\"4\" y1=\"16\" x2=\"20\" y2=\"20\"/></svg>"
+  },
+  {
+    "id": "ui-btn-478",
+    "title": "Champion Winner Trophy",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "trophy, cup, winner, award, champion, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 9H3a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h3\"/><path d=\"M18 9h3a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-3\"/><path d=\"M6 2h12v7a6 6 0 0 1-12 0V2z\"/><line x1=\"12\" y1=\"15\" x2=\"12\" y2=\"19\"/><line x1=\"8\" y1=\"19\" x2=\"16\" y2=\"19\"/></svg>"
+  },
+  {
+    "id": "ui-btn-479",
+    "title": "Medal 1st Place Ribbon",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "medal, ribbon, award, first, gold, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"14\" r=\"6\"/><polyline points=\"8.21 13.89 7 2 12 6 17 2 15.79 13.88\"/></svg>"
+  },
+  {
+    "id": "ui-btn-480",
+    "title": "Sparkles Magic Stars",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "sparkles, magic, clean, stars, shine, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z\"/><path d=\"M19 15l1 3 3 1-3 1-1 3-1-3-3-1 3-1z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-481",
+    "title": "Palette Artist Colors",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "palette, paint, artist, draw, color, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2C6.5 2 2 6.5 2 12a10 10 0 0 0 10 10c1 0 2-1 2-2a2 2 0 0 0-2-2h-1a2 2 0 0 1-2-2 2 2 0 0 1 2-2h4a5 5 0 0 0 5-5c0-5-4.5-9-10-9z\"/><circle cx=\"7\" cy=\"8\" r=\"1.5\" fill=\"currentColor\"/><circle cx=\"12\" cy=\"6\" r=\"1.5\" fill=\"currentColor\"/><circle cx=\"16\" cy=\"9\" r=\"1.5\" fill=\"currentColor\"/></svg>"
+  },
+  {
+    "id": "ui-btn-482",
+    "title": "Paint Brush Stroke",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "brush, paint, stroke, art, drawing, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 2l4 4-9 9-4-1-1-4 10-8z\"/><path d=\"M9 15l-5 5a2.5 2.5 0 0 0 3.5 0l1.5-1.5\"/></svg>"
+  },
+  {
+    "id": "ui-btn-483",
+    "title": "Paint Bucket Pour",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bucket, fill, paint, pour, color, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M19 11L12 4 4 12l7 7 8-8z\"/><path d=\"M5 11l4-4\"/><path d=\"M22 17a3 3 0 0 1-6 0c0-2 3-5 3-5s3 3 3 5z\"/></svg>"
+  },
+  {
+    "id": "ui-btn-484",
+    "title": "Paint Roller Wall",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "roller, wall, paint, renovate, decor, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"14\" height=\"6\" rx=\"2\"/><path d=\"M17 6h3v5a2 2 0 0 1-2 2H12v6a1 1 0 0 1-2 0v-6\"/></svg>"
+  },
+  {
+    "id": "ui-btn-485",
+    "title": "Color Dropper Eyedropper",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "dropper, eyedropper, picker, hex, color, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2l4 4-2 2-1-1-6 6v3H6v-3l6-6-1-1 2-2z\"/><path d=\"M3 21l3-1\"/></svg>"
+  },
+  {
+    "id": "ui-btn-486",
+    "title": "Ruler Scale Measurement",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "ruler, scale, measure, dimensions, size, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"10\" rx=\"2\"/><line x1=\"6\" y1=\"7\" x2=\"6\" y2=\"11\"/><line x1=\"10\" y1=\"7\" x2=\"10\" y2=\"13\"/><line x1=\"14\" y1=\"7\" x2=\"14\" y2=\"11\"/><line x1=\"18\" y1=\"7\" x2=\"18\" y2=\"13\"/></svg>"
+  },
+  {
+    "id": "ui-btn-487",
+    "title": "Compass Geometry Circle",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "compass, geometry, math, draft, circle, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"5\" r=\"2\"/><line x1=\"12\" y1=\"7\" x2=\"5\" y2=\"21\"/><line x1=\"12\" y1=\"7\" x2=\"19\" y2=\"21\"/><line x1=\"8\" y1=\"15\" x2=\"16\" y2=\"15\"/></svg>"
+  },
+  {
+    "id": "ui-btn-488",
+    "title": "Scissors Cut Paper",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "scissors, cut, trim, snip, tailor, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><line x1=\"20\" y1=\"4\" x2=\"8.12\" y2=\"15.88\"/><line x1=\"14.47\" y1=\"14.48\" x2=\"20\" y2=\"20\"/><line x1=\"8.12\" y1=\"8.12\" x2=\"12\" y2=\"12\"/></svg>"
+  },
+  {
+    "id": "ui-btn-489",
+    "title": "Eraser Rubber Clean",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "eraser, delete, clear, rub, remove, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 13l-5 5H4l4-4 9-9 5 5-4 3z\"/><line x1=\"9\" y1=\"9\" x2=\"14\" y2=\"14\"/></svg>"
+  },
+  {
+    "id": "ui-btn-490",
+    "title": "Highlighter Marker Pen",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "highlighter, marker, pen, select, text, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 2l4 4-9 9-4-1-1-4 10-8z\"/><polygon points=\"4 20 2 22 7 21 4 20\"/></svg>"
+  },
+  {
+    "id": "ui-btn-491",
+    "title": "Mouse Cursor Pointer",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "cursor, pointer, click, mouse, arrow, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"3 3 10 21 13 14 20 11 3 3\"/></svg>"
+  },
+  {
+    "id": "ui-btn-492",
+    "title": "Hand Pointer Tap Click",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "hand, click, pointer, touch, tap, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 6V3a1.5 1.5 0 0 0-3 0v10l-2-2a2 2 0 0 0-2.8 2.8L8 18a5 5 0 0 0 4 3h3a5 5 0 0 0 5-5v-6a1.5 1.5 0 0 0-3 0v3m-3-4v4\"/></svg>"
+  },
+  {
+    "id": "ui-btn-493",
+    "title": "Broom Sweep Clean",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "broom, sweep, clean, clear, purge, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"17\" y1=\"3\" x2=\"10\" y2=\"12\"/><polygon points=\"4 19 12 11 15 14 7 22 4 19\"/><line x1=\"4\" y1=\"19\" x2=\"2\" y2=\"21\"/></svg>"
+  },
+  {
+    "id": "ui-btn-494",
+    "title": "Shopping Gift Card",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "giftcard, credit, present, voucher, spend, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/><polyline points=\"2 10 22 10\"/><path d=\"M10 15h4\"/></svg>"
+  },
+  {
+    "id": "ui-btn-495",
+    "title": "Luggage Suitcase Travel",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "suitcase, luggage, travel, vacation, baggage, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"8\" width=\"14\" height=\"13\" rx=\"2\"/><path d=\"M9 8V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v3\"/><line x1=\"9\" y1=\"12\" x2=\"9\" y2=\"17\"/><line x1=\"15\" y1=\"12\" x2=\"15\" y2=\"17\"/></svg>"
+  },
+  {
+    "id": "ui-btn-496",
+    "title": "Passport Travel ID",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "passport, id, visa, international, travel, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2\"/><circle cx=\"12\" cy=\"11\" r=\"3\"/><line x1=\"8\" y1=\"17\" x2=\"16\" y2=\"17\"/></svg>"
+  },
+  {
+    "id": "ui-btn-497",
+    "title": "Hotel Bed Comfort",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "bed, hotel, sleep, room, stay, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2 4v16\"/><path d=\"M2 8h18a2 2 0 0 1 2 2v10\"/><path d=\"M2 17h20\"/><circle cx=\"6\" cy=\"11\" r=\"2\"/></svg>"
+  },
+  {
+    "id": "ui-btn-498",
+    "title": "Restaurant Cutlery Fork Knife",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "restaurant, food, fork, knife, dining, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 2v20M21 2v6a3 3 0 0 1-3 3M4 2v6a3 3 0 0 0 3 3v11M7 2v6\"/></svg>"
+  },
+  {
+    "id": "ui-btn-499",
+    "title": "Coffee Cup Mug Break",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "coffee, tea, cafe, mug, break, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 8h1a4 4 0 0 1 0 8h-1\"/><path d=\"M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z\"/><line x1=\"6\" y1=\"1\" x2=\"6\" y2=\"4\"/><line x1=\"10\" y1=\"1\" x2=\"10\" y2=\"4\"/><line x1=\"14\" y1=\"1\" x2=\"14\" y2=\"4\"/></svg>"
+  },
+  {
+    "id": "ui-btn-500",
+    "title": "Wine Glass Toast Celebrate",
+    "category": "UI & Buttons",
+    "pack": "UI & Buttons",
+    "tags": "wine, drink, toast, glass, celebration, ui, button, icon, interface",
+    "svgCode": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 22h8m-4-7v7m0-7a6 6 0 0 0 6-6V2H6v7a6 6 0 0 0 6 6z\"/></svg>"
+  }
+]

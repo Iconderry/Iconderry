@@ -3,6 +3,9 @@ import { COMPOSITE_SCENE_ELEMENTS } from './compositeScenesData.js';
 import { FROSTED_GLASS_ELEMENTS } from './frostedGlassData.js';
 import { STICKMAN_ELEMENTS } from './stickmanData.js';
 import { SVG_ASSET_ITEMS } from './svgAssetItemsData.js';
+import { TECH_GADGETS_ELEMENTS } from './techGadgetsData.js';
+import { BADGES_EMOJIS_ELEMENTS } from './badgesEmojisData.js';
+import { UI_BUTTONS_ELEMENTS } from './uiButtonsData.js';
 
 export const CORE_INITIAL_ELEMENTS = [
   {
@@ -762,5 +765,8 @@ export const INITIAL_ELEMENTS = [
   ...COMPOSITE_SCENE_ELEMENTS,
   ...FROSTED_GLASS_ELEMENTS,
   ...STICKMAN_ELEMENTS,
+  ...TECH_GADGETS_ELEMENTS,
+  ...BADGES_EMOJIS_ELEMENTS,
+  ...UI_BUTTONS_ELEMENTS,
   ...SVG_ASSET_ITEMS
 ];

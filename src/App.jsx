@@ -4215,10 +4215,35 @@ export default function App() {
 
   // Filters Drag-to-Scroll & Independent Wheel Isolation
   const filtersScrollRef = useRef(null);
+  const asideFilterRef = useRef(null);
   const isDraggingFiltersRef = useRef(false);
   const startYFiltersRef = useRef(0);
   const scrollTopFiltersRef = useRef(0);
   const hasDraggedFiltersRef = useRef(false);
+
+  // Strictly isolate wheel scrolling to the Filters Sidebar:
+  // When cursor is over the filter sidebar, background window/gallery never scrolls!
+  useEffect(() => {
+    const aside = asideFilterRef.current;
+    if (!aside) return;
+
+    const handleWheel = (e) => {
+      const scrollEl = filtersScrollRef.current;
+      if (!scrollEl) return;
+
+      // Strictly stop the page / window from scrolling
+      e.preventDefault();
+      e.stopPropagation();
+
+      // Smoothly scroll the filter sidebar
+      scrollEl.scrollTop += e.deltaY;
+    };
+
+    aside.addEventListener('wheel', handleWheel, { passive: false });
+    return () => {
+      aside.removeEventListener('wheel', handleWheel);
+    };
+  }, []);
 
   const handleFiltersMouseDown = (e) => {
     if (e.button !== 0 || !filtersScrollRef.current) return;
@@ -6218,7 +6243,7 @@ export default function App() {
   // Dynamic Icon Packs collection (supports current Stickman and future packs automatically)
   const availablePacks = useMemo(() => {
     const fromElements = elements.map(item => item.pack).filter(Boolean);
-    const defaultPacks = ['Stickman'];
+    const defaultPacks = ['Stickman', 'Tech Gadgets', 'Badges & Emojis', 'UI & Buttons'];
     return Array.from(new Set([...defaultPacks, ...fromElements]));
   }, [elements]);
 
@@ -9498,26 +9523,16 @@ export default function App() {
             <div className="flex flex-col md:flex-row items-start justify-center gap-5 lg:gap-6 w-full max-w-full mx-auto min-w-0">
             {/* Left Sidebar: Filters & Categories (Desktop sticky sidebar follows scroll alongside gallery items) */}
             <aside 
-              className="hidden md:block w-full md:w-56 lg:w-60 flex-shrink-0 md:sticky md:top-[84px] md:self-start z-20 overscroll-contain"
-              onWheel={(e) => {
-                if (filtersScrollRef.current) {
-                  const el = filtersScrollRef.current;
-                  const canScrollUp = el.scrollTop > 0;
-                  const canScrollDown = el.scrollTop + el.clientHeight < el.scrollHeight;
-                  if ((e.deltaY > 0 && canScrollDown) || (e.deltaY < 0 && canScrollUp)) {
-                    el.scrollTop += e.deltaY;
-                    e.stopPropagation();
-                  }
-                }
-              }}
+              ref={asideFilterRef}
+              className="hidden md:block w-full md:w-56 lg:w-60 flex-shrink-0 md:sticky md:top-[84px] md:self-start z-20 overscroll-contain select-none"
             >
-              <div className={`rounded-2xl border p-3.5 sm:p-4 transition shadow-sm ${
+              <div className={`rounded-2xl border p-3.5 sm:p-4 transition shadow-sm flex flex-col max-h-[calc(100vh-100px)] ${
                 appTheme === 'dark'
                   ? 'bg-[#18191f] border-[#22242c] text-slate-100'
                   : 'bg-white border-slate-200 text-slate-900 shadow-sm'
               }`}>
                 {/* Sidebar Header with Mobile Accordion Toggle */}
-                <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800/80">
+                <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800/80 flex-shrink-0">
                   <div className="flex items-center gap-2">
                     <div className={`p-1.5 rounded-lg ${
                       appTheme === 'dark' ? 'bg-blue-500/10 text-blue-400' : 'bg-blue-50 text-blue-600'
@@ -9567,15 +9582,8 @@ export default function App() {
                   onMouseMove={handleFiltersMouseMove}
                   onMouseUp={handleFiltersMouseUp}
                   onMouseLeave={handleFiltersMouseUp}
-                  onWheel={(e) => {
-                    const el = e.currentTarget;
-                    const canScrollUp = el.scrollTop > 0;
-                    const canScrollDown = el.scrollTop + el.clientHeight < el.scrollHeight;
-                    if ((e.deltaY > 0 && canScrollDown) || (e.deltaY < 0 && canScrollUp)) {
-                      e.stopPropagation();
-                    }
-                  }}
-                  className={`${mobileFilterOpen ? 'flex' : 'hidden'} md:flex flex-col gap-1.5 mt-3 max-h-[60vh] md:max-h-[calc(100vh-190px)] overflow-y-auto overscroll-contain pr-1 scrollbar-thin cursor-grab active:cursor-grabbing select-none`}
+                  style={{ overscrollBehavior: 'contain' }}
+                  className={`${mobileFilterOpen ? 'flex' : 'hidden'} md:flex flex-col gap-1.5 mt-3 flex-1 overflow-y-auto overscroll-contain pr-1.5 scrollbar-thin cursor-grab active:cursor-grabbing select-none`}
                 >
                   {categories.map((cat) => {
                     const isFavCat = cat === 'Favorites';
