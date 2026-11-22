@@ -46,9 +46,9 @@
       (function() {
         var isCap = Boolean(
           window.AndroidNativeDownloader ||
-          window.Capacitor ||
+          (window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform()) ||
           window.location.protocol === 'capacitor:' ||
-          /wv|Capacitor/i.test(navigator.userAgent) ||
+          (/wv/i.test(navigator.userAgent) && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) ||
           (window.location.hostname === 'localhost' && /Android/i.test(navigator.userAgent))
         );
         if (isCap) {

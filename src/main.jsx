@@ -53,19 +53,47 @@ createRoot(document.getElementById('root')).render(
   </StrictMode>,
 )
 
-// Register service worker for PWA browser installation & offline asset caching
-if (typeof window !== 'undefined' && 'serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch((err) => {
-      console.debug('ServiceWorker registration optional:', err);
+// Register service worker for PWA browser installation & offline asset caching (ONLY in web browsers, never in desktop Tauri / native apps)
+const isDesktopApp = typeof window !== 'undefined' && (
+  Boolean(window.__TAURI__) ||
+  Boolean(window.__TAURI_INTERNALS__) ||
+  window.location.hostname === 'tauri.localhost' ||
+  window.location.protocol === 'tauri:'
+);
+
+if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
+  if (isDesktopApp) {
+    // Unregister any active service worker and clear stale caches inside desktop WebView
+    navigator.serviceWorker.getRegistrations().then((registrations) => {
+      for (const reg of registrations) {
+        reg.unregister();
+      }
     });
-  });
+    if ('caches' in window) {
+      caches.keys().then((names) => {
+        for (const name of names) {
+          caches.delete(name);
+        }
+      });
+    }
+  } else if (window.location.protocol.startsWith('http') && window.location.hostname !== 'localhost') {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js').catch((err) => {
+        console.debug('ServiceWorker registration optional:', err);
+      });
+    });
+  }
 }
 
-// Add native capacitor flag class to root element for status bar safe-area insets (ONLY IN NATIVE APK)
+// Add native capacitor flag class to root element for status bar safe-area insets (ONLY IN NATIVE MOBILE APK)
 if (typeof window !== 'undefined') {
-  const isNative = window.Capacitor?.isNativePlatform?.() || (window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform());
-  if (isNative) {
+  const isNativeMobile = Boolean(
+    window.AndroidNativeDownloader ||
+    (window.Capacitor?.isNativePlatform?.()) ||
+    window.location.protocol === 'capacitor:' ||
+    (/wv/i.test(navigator.userAgent) && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent))
+  );
+  if (isNativeMobile) {
     document.documentElement.classList.add('is-native-capacitor');
   }
 }

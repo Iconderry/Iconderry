@@ -23,6 +23,7 @@ if (args.includes('build') && (res.status === 0 || res.status === null)) {
   const releaseDir = path.join(rootDir, 'src-tauri', 'target', 'release');
   const appExe = path.join(releaseDir, 'app.exe');
   const targetExe = path.join(rootDir, 'Vectorderry-Native.exe');
+  const rootExe = path.join(rootDir, 'Vectorderry.exe');
   
   const setupExe = path.join(releaseDir, 'bundle', 'nsis', 'Vectorderry_1.0.0_x64-setup.exe');
   const targetSetup = path.join(rootDir, 'Vectorderry-Native-Setup.exe');
@@ -30,7 +31,8 @@ if (args.includes('build') && (res.status === 0 || res.status === null)) {
   try {
     if (fs.existsSync(appExe)) {
       fs.copyFileSync(appExe, targetExe);
-      console.log('✓ Updated root Vectorderry-Native.exe');
+      fs.copyFileSync(appExe, rootExe);
+      console.log('✓ Updated root Vectorderry-Native.exe & Vectorderry.exe');
     }
     if (fs.existsSync(setupExe)) {
       fs.copyFileSync(setupExe, targetSetup);
