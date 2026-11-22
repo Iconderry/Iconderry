@@ -4,7 +4,7 @@
     "type": "APK",
     "kind": "Directory"
   },
-  "applicationId": "com.iconderry.app",
+  "applicationId": "com.vectorderry.app",
   "variantName": "release",
   "elements": [
     {

@@ -6,11 +6,11 @@ import {
 
 const FAQ_ITEMS = [
   {
-    q: 'Do I need to give attribution or link back to Iconderry?',
-    a: 'Attribution is NOT legally required for personal or commercial projects. You can use any downloaded icon in your apps, websites, and client projects without placing our name. However, a shoutout or link back to iconderry.vercel.app is always deeply appreciated by our community!'
+    q: 'Do I need to give attribution or link back to Vectorderry?',
+    a: 'Attribution is NOT legally required for personal or commercial projects. You can use any downloaded icon in your apps, websites, and client projects without placing our name. However, a shoutout or link back to vectorderry.com is always deeply appreciated by our community!'
   },
   {
-    q: 'Can I use Iconderry icons in paid commercial client projects?',
+    q: 'Can I use Vectorderry icons in paid commercial client projects?',
     a: 'Yes! You have full commercial rights. Whether you are building an e-commerce store, a paid SaaS dashboard, or a mobile app for a paying client, you are completely free to use, recolor, and export any vector asset.'
   },
   {
@@ -18,24 +18,24 @@ const FAQ_ITEMS = [
     a: 'Absolutely. You can embed the SVGs, 8K PNGs, or WebP files directly into your iOS (Swift/SwiftUI), Android (Kotlin), Flutter, or React Native production builds without any licensing royalties.'
   },
   {
-    q: 'Can I modify the icons in Iconderry Studio, Figma, or Illustrator?',
+    q: 'Can I modify the icons in Vectorderry Studio, Figma, or Illustrator?',
     a: 'Yes. You are encouraged to modify colors, stroke weights, add 3D extrusion, lighting glows, or combine multiple icons into custom artwork.'
   },
   {
     q: 'What is strictly PROHIBITED under this license?',
-    a: 'You CANNOT take Iconderry icons and resell them as a standalone icon pack, bundle them on a competing icon marketplace, or offer an automated API that clones our library. In short: use them freely in your products, but do not resell our raw assets as icon packs.'
+    a: 'You CANNOT take Vectorderry icons and resell them as a standalone icon pack, bundle them on a competing icon marketplace, or offer an automated API that clones our library. In short: use them freely in your products, but do not resell our raw assets as icon packs.'
   },
   {
     q: 'Can I trademark an icon as my company logo?',
-    a: 'Because Iconderry icons are publicly available to everyone under a free commercial license, you cannot register exclusive trademark rights to a raw, unmodified icon. However, if you significantly customize and incorporate an icon as part of a unique composite brand logo, that composite work belongs to you.'
+    a: 'Because Vectorderry icons are publicly available to everyone under a free commercial license, you cannot register exclusive trademark rights to a raw, unmodified icon. However, if you significantly customize and incorporate an icon as part of a unique composite brand logo, that composite work belongs to you.'
   },
   {
     q: 'Are animated GIFs and WebP exports covered under the same license?',
-    a: 'Yes! All export formats produced by Iconderry Studio (SVG, PNG up to 8K, WebP, GIF, 3D Canvas assets) are governed by this exact same royalty-free license.'
+    a: 'Yes! All export formats produced by Vectorderry Studio (SVG, PNG up to 8K, WebP, GIF, 3D Canvas assets) are governed by this exact same royalty-free license.'
   },
   {
     q: 'Is there any monthly subscription or hidden fee?',
-    a: 'No. Iconderry is 100% free to search, edit, style, and download. There are no surprise watermarks or paywalls.'
+    a: 'No. Vectorderry is 100% free to search, edit, style, and download. There are no surprise watermarks or paywalls.'
   }
 ];
 
@@ -43,8 +43,8 @@ export default function LicenseView({ appTheme = 'light', onOpenStudio }) {
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
   const [copiedNotice, setCopiedNotice] = useState(false);
 
-  const legalDisclaimerText = `Iconderry Free Commercial License:
-All vector icons, SVG code, PNG images, and graphic assets downloaded from Iconderry (iconderry.vercel.app) are licensed for both personal and commercial use worldwide, perpetually and royalty-free.
+  const legalDisclaimerText = `Vectorderry Free Commercial License:
+All vector icons, SVG code, PNG images, and graphic assets downloaded from Vectorderry (vectorderry.com) are licensed for both personal and commercial use worldwide, perpetually and royalty-free.
 
 Permitted: Commercial & personal websites, SaaS apps, mobile applications, client deliverables, advertising, social media graphics, print media, and modified derivative works.
 Prohibited: Reselling, bundling, or redistributing the raw vector files as a standalone icon set or competing graphics repository.
@@ -69,7 +69,7 @@ Attribution: Not required, but appreciated.`;
           </div>
 
           <h1 className={`text-3xl sm:text-5xl font-black tracking-tight mb-4 ${appTheme === 'dark' ? 'text-white' : 'text-slate-900'}`}>
-            Iconderry Commercial License & Terms
+            Vectorderry Commercial License & Terms
           </h1>
 
           <p className={`text-sm sm:text-base leading-relaxed ${appTheme === 'dark' ? 'text-slate-400' : 'text-slate-600'}`}>
@@ -110,7 +110,7 @@ Attribution: Not required, but appreciated.`;
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" />
-                <span><strong>Full Modification Rights</strong>: Recolor, reshape, add 3D depth, and apply filters in Iconderry Studio.</span>
+                <span><strong>Full Modification Rights</strong>: Recolor, reshape, add 3D depth, and apply filters in Vectorderry Studio.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" />
@@ -150,7 +150,7 @@ Attribution: Not required, but appreciated.`;
               </li>
               <li className="flex items-start gap-2.5">
                 <XCircle className="w-4 h-4 text-rose-400 flex-shrink-0 mt-0.5" />
-                <span><strong>Trademarking Raw Icons</strong>: You cannot register an unmodified Iconderry icon as your exclusive legal trademark.</span>
+                <span><strong>Trademarking Raw Icons</strong>: You cannot register an unmodified Vectorderry icon as your exclusive legal trademark.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <XCircle className="w-4 h-4 text-rose-400 flex-shrink-0 mt-0.5" />
@@ -261,7 +261,7 @@ Attribution: Not required, but appreciated.`;
             className="w-full sm:w-auto px-6 py-3 rounded-2xl font-bold text-sm bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 shadow-lg shadow-cyan-500/30 hover:scale-105 transition-all flex items-center justify-center gap-2 cursor-pointer flex-shrink-0"
           >
             <Sparkles className="w-4 h-4" />
-            <span>Explore Iconderry Gallery</span>
+            <span>Explore Vectorderry Gallery</span>
           </button>
         </div>
       </div>

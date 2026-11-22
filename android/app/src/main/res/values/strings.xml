@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Iconderry</string>
-    <string name="title_activity_main">Iconderry</string>
-    <string name="package_name">com.iconderry.app</string>
-    <string name="custom_url_scheme">com.iconderry.app</string>
+    <string name="app_name">Vectorderry</string>
+    <string name="title_activity_main">Vectorderry</string>
+    <string name="package_name">com.vectorderry.app</string>
+    <string name="custom_url_scheme">com.vectorderry.app</string>
 </resources>

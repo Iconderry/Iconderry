@@ -6,6 +6,10 @@ import { SVG_ASSET_ITEMS } from './svgAssetItemsData.js';
 import { TECH_GADGETS_ELEMENTS } from './techGadgetsData.js';
 import { BADGES_EMOJIS_ELEMENTS } from './badgesEmojisData.js';
 import { UI_BUTTONS_ELEMENTS } from './uiButtonsData.js';
+import { DOODLES_ELEMENTS } from './doodlesData.js';
+import { SOCIAL_CREATOR_ELEMENTS } from './socialMediaCreatorData.js';
+import { NEON_CYBERPUNK_ELEMENTS } from './neonCyberpunkData.js';
+import { INDIAN_CULTURE_ELEMENTS } from './indianCultureData.js';
 
 export const CORE_INITIAL_ELEMENTS = [
   {
@@ -768,5 +772,9 @@ export const INITIAL_ELEMENTS = [
   ...TECH_GADGETS_ELEMENTS,
   ...BADGES_EMOJIS_ELEMENTS,
   ...UI_BUTTONS_ELEMENTS,
+  ...DOODLES_ELEMENTS,
+  ...SOCIAL_CREATOR_ELEMENTS,
+  ...NEON_CYBERPUNK_ELEMENTS,
+  ...INDIAN_CULTURE_ELEMENTS,
   ...SVG_ASSET_ITEMS
 ];

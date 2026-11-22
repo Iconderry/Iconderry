@@ -1,8 +1,11 @@
 {
-  "name": "iconderry",
+  "name": "vectorderry",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "main": "electron/main.cjs",
+  "author": "Global Score Analytics",
+  "description": "Vectorderry - Free Vector Icons, SVG Studio & Custom Graphic Generator",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -10,7 +13,51 @@
     "preview": "vite preview",
     "cap:sync": "npm run build && npx cap sync",
     "cap:open": "npx cap open android",
-    "build:android": "npm run build && npx cap sync android"
+    "build:android": "npm run build && npx cap sync android",
+    "electron:dev": "electron .",
+    "electron:build": "vite build && electron-builder --win --x64",
+    "electron:dir": "vite build && electron-builder --win --dir",
+    "electron:msix": "vite build && electron-builder --win appx --x64",
+    "tauri:dev": "node scripts/run-tauri.cjs dev",
+    "tauri:build": "node scripts/run-tauri.cjs build"
+  },
+  "build": {
+    "electronVersion": "26.6.10",
+    "appId": "com.vectorderry.app",
+    "productName": "Vectorderry",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "public/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable",
+        "appx"
+      ],
+      "icon": "public/pwa-512x512.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Vectorderry"
+    },
+    "appx": {
+      "applicationId": "Vectorderry",
+      "identityName": "GlobalSkillArena.Vectorderry-VectorSVGStudio",
+      "publisher": "CN=9A03E4CC-EAB6-4967-B2A6-396D153AFAE7",
+      "publisherDisplayName": "Global Score Analytics",
+      "displayName": "Vectorderry - Vector SVG Studio",
+      "backgroundColor": "#030712",
+      "minVersion": "10.0.17763.0",
+      "maxVersionTested": "10.0.22621.0"
+    }
   },
   "dependencies": {
     "@capacitor/android": "^8.5.2",
@@ -30,10 +77,13 @@
   },
   "devDependencies": {
     "@capacitor/cli": "^8.5.2",
+    "@tauri-apps/cli": "^2.12.4",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
     "@vitejs/plugin-react": "^6.1.1",
     "autoprefixer": "^10.6.1",
+    "electron": "^26.6.10",
+    "electron-builder": "^26.18.0",
     "oxlint": "^1.81.0",
     "postcss": "^8.5.28",
     "sharp": "^0.35.5",

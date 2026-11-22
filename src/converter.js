@@ -2,6 +2,7 @@ import { replaceSvgColors, applyUniversalStroke } from './colorUtils';
 import { transformSvgStyle } from './styleTransformer';
 import { applyLayerTransforms, extractSvgLayers } from './layerUtils';
 import { GIFEncoder, quantize, applyPalette } from 'gifenc';
+import { normalizeAndSanitizeSvg } from './svgNormalizer';
 
 /**
  * Converts a 2D canvas to a Uint8Array containing pure PNG binary data
@@ -638,7 +639,7 @@ function embedBadgeShapeIntoSvg(svgCode, adjustments, width, height) {
 }
 
 function prepareSvgWithAdjustments(svgCode, adjustments = {}, targetWidth, targetHeight, forVectorSvgExport = false) {
-  let res = svgCode;
+  let res = normalizeAndSanitizeSvg(svgCode);
   if (!res.includes('xmlns=')) {
     res = res.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
   }

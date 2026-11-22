@@ -95,7 +95,8 @@ export function tagSvgElements(svgEl) {
       el.setAttribute('data-layer-id', `layer_${layerIndex}`);
     }
     if (!el.hasAttribute('data-orig-transform')) {
-      el.setAttribute('data-orig-transform', el.getAttribute('transform') || '');
+      const rawTr = (el.getAttribute('transform') || '').trim();
+      el.setAttribute('data-orig-transform', rawTr);
     }
     layerIndex++;
   });
@@ -162,8 +163,12 @@ export function extractSvgLayers(svgCode) {
         layerId = `layer_${layerIndex}`;
         el.setAttribute('data-layer-id', layerId);
       }
-      if (!el.hasAttribute('data-orig-transform')) {
-        el.setAttribute('data-orig-transform', el.getAttribute('transform') || '');
+      const curOrig = (el.getAttribute('data-orig-transform') || '').trim();
+      const rawTr = (el.getAttribute('transform') || '').trim();
+      if (!curOrig && rawTr) {
+        el.setAttribute('data-orig-transform', rawTr);
+      } else if (!el.hasAttribute('data-orig-transform')) {
+        el.setAttribute('data-orig-transform', rawTr);
       }
 
       // Determine primary color
@@ -310,6 +315,32 @@ export function applyLayerTransforms(
     const svgEl = doc.querySelector('svg');
     if (!svgEl) return svgCode;
 
+    // Expand all SVG filter regions so dragged or scaled elements never get clipped at filter boundaries
+    const filterEls = svgEl.querySelectorAll('filter');
+    filterEls.forEach(f => {
+      f.setAttribute('x', '-400%');
+      f.setAttribute('y', '-400%');
+      f.setAttribute('width', '900%');
+      f.setAttribute('height', '900%');
+    });
+
+    // Ensure root SVG and all parent groups have overflow: visible
+    svgEl.setAttribute('overflow', 'visible');
+    const origSvgStyle = svgEl.getAttribute('style') || '';
+    if (!origSvgStyle.includes('overflow')) {
+      svgEl.setAttribute('style', `${origSvgStyle ? origSvgStyle + '; ' : ''}overflow: visible !important;`);
+    } else {
+      svgEl.setAttribute('style', origSvgStyle.replace(/overflow\s*:\s*[^;]+;?/gi, 'overflow: visible !important;'));
+    }
+
+    const groupEls = svgEl.querySelectorAll('g');
+    groupEls.forEach(g => {
+      const gStyle = g.getAttribute('style') || '';
+      if (!gStyle.includes('overflow')) {
+        g.setAttribute('style', `${gStyle ? gStyle + '; ' : ''}overflow: visible;`);
+      }
+    });
+
     // Ensure all visual elements have data-layer-id so transforms, deletes, and styles map accurately
     tagSvgElements(svgEl);
 
@@ -407,8 +438,13 @@ export function applyLayerTransforms(
 
     // 2. Apply layer transforms (X/Y/Z translation, 3D pitch/yaw, 360 rotation, and scale)
     if (hasTransforms) {
+      const processedCleanIds = new Set();
       Object.entries(layerTransforms).forEach(([rawId, transform]) => {
         if (!transform) return;
+        const cleanId = String(rawId).replace(/^pf_studio_/i, '');
+        if (processedCleanIds.has(cleanId)) return;
+        processedCleanIds.add(cleanId);
+
         const {
           x = 0,
           y = 0,
@@ -424,18 +460,44 @@ export function applyLayerTransforms(
 
         if (x === 0 && y === 0 && z === 0 && rotate === 0 && rotateX === 0 && rotateY === 0 && scaleX === 1 && scaleY === 1) return;
 
-        const cleanId = String(rawId).replace(/^pf_studio_/i, '');
         const numOnly = cleanId.replace(/\D/g, '');
         const el = svgEl.querySelector(`[data-layer-id="${rawId}"]`) ||
                    svgEl.querySelector(`[data-layer-id="${cleanId}"]`) ||
                    (numOnly ? svgEl.querySelector(`[data-layer-id="layer_${numOnly}"]`) : null);
         if (!el) return;
 
-        const existingTransform = el.hasAttribute('data-orig-transform')
-          ? (el.getAttribute('data-orig-transform') || '')
-          : (el.getAttribute('transform') || '');
-        if (!el.hasAttribute('data-orig-transform')) {
-          el.setAttribute('data-orig-transform', existingTransform.trim());
+        // Ensure this layer and its parent containers are never clipped by clip-path, mask, or overflow:hidden
+        if (el.hasAttribute('clip-path')) el.removeAttribute('clip-path');
+        if (el.hasAttribute('mask')) el.removeAttribute('mask');
+
+        let ancestor = el.parentElement;
+        while (ancestor && ancestor !== svgEl) {
+          if (ancestor.hasAttribute('clip-path')) {
+            ancestor.removeAttribute('clip-path');
+          }
+          if (ancestor.hasAttribute('mask')) {
+            ancestor.removeAttribute('mask');
+          }
+          if (ancestor.hasAttribute('overflow')) {
+            ancestor.removeAttribute('overflow');
+          }
+          if (ancestor.style) {
+            if (ancestor.style.overflow && ancestor.style.overflow !== 'visible') {
+              ancestor.style.overflow = 'visible';
+            }
+          }
+          if (ancestor.classList && ancestor.classList.contains('overflow-hidden')) {
+            ancestor.classList.remove('overflow-hidden');
+            ancestor.classList.add('overflow-visible');
+          }
+          ancestor = ancestor.parentElement;
+        }
+
+        let origAttr = (el.getAttribute('data-orig-transform') || '').trim();
+        const rawTr = (el.getAttribute('transform') || '').trim();
+        if (!origAttr && rawTr && !el.hasAttribute('data-orig-transform')) {
+          origAttr = rawTr;
+          el.setAttribute('data-orig-transform', rawTr);
         }
 
         // Clean out any existing transform CSS
@@ -473,7 +535,6 @@ export function applyLayerTransforms(
           el.setAttribute('style', cleanStyle);
         }
 
-        const origAttr = (el.getAttribute('data-orig-transform') || '').trim();
         const transformParts = [];
 
         // Center origin calculation: if cx, cy are provided, translate to origin, rotate & scale, then translate back

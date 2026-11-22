@@ -1,4 +1,4 @@
-package com.iconderry.app;
+package com.vectorderry.app;
 
 import android.content.ContentValues;
 import android.graphics.Color;

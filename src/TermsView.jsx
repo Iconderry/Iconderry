@@ -56,7 +56,7 @@ export default function TermsView({ appTheme = 'dark', onOpenStudio, onOpenPriva
           <p className={`text-sm sm:text-base leading-relaxed ${
             isDark ? 'text-slate-400' : 'text-slate-600'
           }`}>
-            Effective Date: October 2026. Please read these terms carefully before using <strong>Iconderry</strong> on the web or via our Android mobile application.
+            Effective Date: October 2026. Please read these terms carefully before using <strong>Vectorderry</strong> on the web or via our Android mobile application.
           </p>
         </div>
 
@@ -71,7 +71,7 @@ export default function TermsView({ appTheme = 'dark', onOpenStudio, onOpenPriva
               Acceptance of Terms
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed">
-              By accessing, browsing, installing, or exporting assets from Iconderry (the "Platform" or "Service"), you agree to be bound by these Terms of Service and our Commercial License. If you do not agree to all terms, please refrain from using the application.
+              By accessing, browsing, installing, or exporting assets from Vectorderry (the "Platform" or "Service"), you agree to be bound by these Terms of Service and our Commercial License. If you do not agree to all terms, please refrain from using the application.
             </p>
           </section>
 
@@ -82,7 +82,7 @@ export default function TermsView({ appTheme = 'dark', onOpenStudio, onOpenPriva
               Permitted Commercial &amp; Personal Use
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed">
-              Iconderry grants you a worldwide, perpetual, royalty-free license to use all exported vector files, SVGs, PNGs, and graphics in:
+              Vectorderry grants you a worldwide, perpetual, royalty-free license to use all exported vector files, SVGs, PNGs, and graphics in:
             </p>
             <ul className="space-y-2 text-xs sm:text-sm list-disc pl-5">
               <li>Commercial and personal web applications, software, and dashboards.</li>
@@ -99,13 +99,13 @@ export default function TermsView({ appTheme = 'dark', onOpenStudio, onOpenPriva
               Prohibited Uses &amp; Restrictions
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed">
-              To protect the Iconderry creator community, the following actions are strictly forbidden:
+              To protect the Vectorderry creator community, the following actions are strictly forbidden:
             </p>
             <div className={`p-4 rounded-xl border space-y-2 text-xs ${
               isDark ? 'bg-rose-950/20 border-rose-900/40 text-rose-300' : 'bg-rose-50 border-rose-200 text-rose-700'
             }`}>
-              <p>❌ <strong>No Reselling of Raw Assets:</strong> You may not repackage, re-license, or resell Iconderry vector icons as standalone icon packs or icon marketplace assets.</p>
-              <p>❌ <strong>No Scraping or Cloning:</strong> You may not use automated scrapers, bots, or crawling software to mirror or replicate the Iconderry platform or database.</p>
+              <p>❌ <strong>No Reselling of Raw Assets:</strong> You may not repackage, re-license, or resell Vectorderry vector icons as standalone icon packs or icon marketplace assets.</p>
+              <p>❌ <strong>No Scraping or Cloning:</strong> You may not use automated scrapers, bots, or crawling software to mirror or replicate the Vectorderry platform or database.</p>
               <p>❌ <strong>No Malicious or Unlawful Content:</strong> You may not upload vector artwork that promotes hate speech, violence, copyright infringement, or illegal material.</p>
             </div>
           </section>
@@ -128,7 +128,7 @@ export default function TermsView({ appTheme = 'dark', onOpenStudio, onOpenPriva
               Disclaimer of Warranties &amp; Limitation of Liability
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed">
-              Iconderry and all related services, tools, and export functions are provided on an <strong>"AS IS" and "AS AVAILABLE"</strong> basis without warranties of any kind. In no event shall Iconderry or its creators be liable for any direct, indirect, incidental, or consequential damages resulting from the use or inability to use the platform.
+              Vectorderry and all related services, tools, and export functions are provided on an <strong>"AS IS" and "AS AVAILABLE"</strong> basis without warranties of any kind. In no event shall Vectorderry or its creators be liable for any direct, indirect, incidental, or consequential damages resulting from the use or inability to use the platform.
             </p>
           </section>
 
@@ -139,7 +139,7 @@ export default function TermsView({ appTheme = 'dark', onOpenStudio, onOpenPriva
               Modifications to Service &amp; Terms
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed">
-              We reserve the right to modify, enhance, or temporarily suspend features within Iconderry at any time. Continued use of the platform after updates indicates your acceptance of revised terms.
+              We reserve the right to modify, enhance, or temporarily suspend features within Vectorderry at any time. Continued use of the platform after updates indicates your acceptance of revised terms.
             </p>
           </section>
 
@@ -153,7 +153,7 @@ export default function TermsView({ appTheme = 'dark', onOpenStudio, onOpenPriva
               </div>
               <div>
                 <div className="text-xs font-bold text-white">Questions about our Terms?</div>
-                <div className="text-xs text-purple-400 font-mono">iconderrysupport@gmail.com</div>
+                <div className="text-xs text-purple-400 font-mono">vectorderrysupport@gmail.com</div>
               </div>
             </div>
             <button

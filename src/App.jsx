@@ -32,9 +32,11 @@ import TermsView from './TermsView';
 import AboutView from './AboutView';
 import CommunityView from './CommunityView';
 import { isCssOrHtmlContent, convertCssToSvg, normalizeForeignObjectSvg } from './cssToSvgConverter';
+import { normalizeAndSanitizeSvg } from './svgNormalizer';
 import AssetDetailModal from './AssetDetailModal';
 import AuthModal from './AuthModal';
 import EditAssetDetailsModal from './components/EditAssetDetailsModal';
+import CreatorStudioView from './CreatorStudioView';
 import { App as CapApp } from '@capacitor/app';
 
 
@@ -1528,7 +1530,7 @@ export default function App() {
         const path = (window.location.pathname || '').replace(/^\/+/, '').toLowerCase();
         const hash = (window.location.hash || '').replace(/^#+/, '').toLowerCase();
         const clean = path || hash;
-        if (['privacy', 'terms', 'about', 'community', 'blog', 'license', 'settings', 'browse'].includes(clean)) {
+        if (['privacy', 'terms', 'about', 'community', 'blog', 'license', 'settings', 'browse', 'creator-studio'].includes(clean)) {
           setActiveTab(clean === 'browse' ? 'browse' : clean);
         } else if (!clean) {
           setActiveTab('browse');
@@ -1662,13 +1664,13 @@ export default function App() {
     if (detailModalAsset) {
       url.searchParams.set('icon', detailModalAsset.id);
       window.history.replaceState({}, '', url.toString());
-      document.title = `${detailModalAsset.title} - Free Icon Download | Iconderry`;
+      document.title = `${detailModalAsset.title} - Free Vector Asset | Vectorderry`;
     } else {
       if (url.searchParams.has('icon')) {
         url.searchParams.delete('icon');
         window.history.replaceState({}, '', url.toString());
       }
-      document.title = 'Iconderry - Advanced Visual Grading & 8K Multi-Format Engine';
+      document.title = 'Vectorderry - Free Vector Studio & 8K Multi-Format Engine';
     }
   }, [detailModalAsset]);
 
@@ -2327,7 +2329,15 @@ export default function App() {
           const node = svgContainer?.querySelector(`[data-layer-id="${id}"]`) ||
             svgContainer?.querySelector(`[data-layer-id="${cleanId}"]`) ||
             (numOnly ? svgContainer?.querySelector(`[data-layer-id="layer_${numOnly}"]`) : null);
-          const origAttr = node ? (node.getAttribute('data-orig-transform') || '') : '';
+          const dataOrig = node ? (node.getAttribute('data-orig-transform') || '').trim() : '';
+          const rawTr = node ? (node.getAttribute('transform') || '').trim() : '';
+          const init = initialTransforms[cleanId] || initialTransforms[id] || { x: 0, y: 0, rotate: 0, scaleX: 1, scaleY: 1 };
+          const hasExistingStudioTransform = (init.x !== 0 || init.y !== 0 || (init.rotate && init.rotate !== 0) || (init.scaleX !== undefined && init.scaleX !== 1));
+          let origAttr = dataOrig;
+          if (!origAttr && !hasExistingStudioTransform && rawTr && node && !node.hasAttribute('data-orig-transform')) {
+            origAttr = rawTr;
+            node.setAttribute('data-orig-transform', rawTr);
+          }
           const baseTransform = node ? (node.getAttribute('data-base-transform') || '') : '';
           const isHtml = node ? (Boolean(node.closest('foreignObject')) || node.tagName?.toLowerCase() === 'div' || node.tagName?.toLowerCase() === 'span') : false;
           const parentMatrix = (isHtml && node) ? getParentTransformMatrix(node) : null;
@@ -2384,6 +2394,27 @@ export default function App() {
             }
             hasActuallyMoved = true;
             document.body.classList.add('is-dragging-layer');
+
+            // Unclip all active dragged nodes and their ancestors in live DOM so elements never get cropped during drag
+            activeDomNodes.forEach(({ node }) => {
+              if (!node) return;
+              if (node.hasAttribute('clip-path')) node.removeAttribute('clip-path');
+              if (node.hasAttribute('mask')) node.removeAttribute('mask');
+              let p = node.parentElement;
+              while (p && p !== svgEl) {
+                if (p.hasAttribute('clip-path')) p.removeAttribute('clip-path');
+                if (p.hasAttribute('mask')) p.removeAttribute('mask');
+                if (p.hasAttribute('overflow')) p.removeAttribute('overflow');
+                if (p.style && p.style.overflow && p.style.overflow !== 'visible') {
+                  p.style.overflow = 'visible';
+                }
+                if (p.classList && p.classList.contains('overflow-hidden')) {
+                  p.classList.remove('overflow-hidden');
+                  p.classList.add('overflow-visible');
+                }
+                p = p.parentElement;
+              }
+            });
           }
 
           if (moveEvt.preventDefault) moveEvt.preventDefault();
@@ -2531,9 +2562,7 @@ export default function App() {
                     x: newX,
                     y: newY
                   };
-                  if (id !== cleanId) {
-                    updatedTransforms[id] = updatedTransforms[cleanId];
-                  }
+                  delete updatedTransforms[`pf_studio_${cleanId}`];
                 });
                 layerTransformsRef.current = updatedTransforms;
 
@@ -2608,9 +2637,13 @@ export default function App() {
                 setLayerTransforms(updatedTransforms);
 
                 justFinishedLayerDragRef.current = true;
+                requestAnimationFrame(() => {
+                  updateTransformBox(activeIds);
+                });
                 setTimeout(() => {
                   justFinishedLayerDragRef.current = false;
-                }, 100);
+                  updateTransformBox(activeIds);
+                }, 80);
 
                 if (dragInitialSnapshotRef.current) {
                   setUndoStack(prev => [...prev.slice(-30), dragInitialSnapshotRef.current]);
@@ -4303,7 +4336,8 @@ export default function App() {
     const isNewAsset = prevAssetIdRef.current !== selectedAsset.id;
     prevAssetIdRef.current = selectedAsset.id;
 
-    const { layers } = extractSvgLayers(selectedAsset.svgCode);
+    const cleanAssetSvg = normalizeAndSanitizeSvg(selectedAsset.svgCode || '');
+    const { layers } = extractSvgLayers(cleanAssetSvg);
     setSvgLayers(layers);
 
     if (isNewAsset) {
@@ -4337,7 +4371,7 @@ export default function App() {
       let natRatio = 1;
       let natW = 384;
       let natH = 384;
-      const vbMatch = selectedAsset.svgCode.match(/viewBox=["']\s*([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s*["']/i);
+      const vbMatch = cleanAssetSvg.match(/viewBox=["']\s*([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s*["']/i);
       if (vbMatch) {
         const vbW = parseFloat(vbMatch[3]);
         const vbH = parseFloat(vbMatch[4]);
@@ -4439,8 +4473,8 @@ export default function App() {
   const baseStyledSvg = useMemo(() => {
     if (!selectedAsset) return '';
 
-    // Normalize foreignObject SVG so it maintains clean 200x200 layout matching viewBox
-    let sourceSvg = normalizeForeignObjectSvg(selectedAsset.svgCode || '');
+    // Universal normalizer ensures all colors, strokes, shaders, and viewBox coordinates are 100% controllable
+    let sourceSvg = normalizeAndSanitizeSvg(normalizeForeignObjectSvg(selectedAsset.svgCode || ''));
 
     // Ensure overflow: visible on root <svg> without duplicating style attribute
     sourceSvg = sourceSvg.replace(/<svg\b([^>]*)>/i, (m, attrs) => {
@@ -4448,6 +4482,16 @@ export default function App() {
         return `<svg${attrs.replace(/style="([^"]*)"/i, (sm, s) => `style="${s.includes('overflow') ? s : s + '; overflow: visible;'}"`)}>`;
       }
       return `<svg${attrs} style="overflow: visible;">`;
+    });
+
+    // Expand all SVG filter regions so transformed elements never clip at filter boundaries
+    sourceSvg = sourceSvg.replace(/<filter\b([^>]*)>/gi, (match, attrs) => {
+      let cleanAttrs = attrs
+        .replace(/\bx="[^"]*"/gi, '')
+        .replace(/\by="[^"]*"/gi, '')
+        .replace(/\bwidth="[^"]*"/gi, '')
+        .replace(/\bheight="[^"]*"/gi, '');
+      return `<filter${cleanAttrs} x="-400%" y="-400%" width="900%" height="900%">`;
     });
 
     // UNIVERSAL XML SANITIZER: Combine any multiple style attributes on the same tag into a single valid style attribute
@@ -4802,6 +4846,8 @@ export default function App() {
           (numOnly ? svgContainer.querySelector(`[data-layer-id="layer_${numOnly}"]`) : null);
       }).filter(Boolean);
     }
+
+    nodes = Array.from(new Set(nodes));
 
     if (nodes.length === 0) {
       setTransformBox(null);
@@ -6112,6 +6158,15 @@ export default function App() {
     const rawLayerId = (shapeEl && shapeEl.getAttribute('data-layer-id')) || target.getAttribute('data-layer-id') || target.closest('[data-layer-id]')?.getAttribute('data-layer-id');
     const layerId = rawLayerId ? rawLayerId.replace(/^pf_studio_/, '') : null;
 
+    if (shapeEl && !shapeEl.hasAttribute('data-orig-transform')) {
+      const init = layerId ? (layerTransformsRef.current[layerId] || layerTransformsRef.current[rawLayerId]) : null;
+      const hasStudioTransform = init && (init.x !== 0 || init.y !== 0 || (init.rotate && init.rotate !== 0));
+      const rawTr = (shapeEl.getAttribute('transform') || '').trim();
+      if (rawTr && !hasStudioTransform) {
+        shapeEl.setAttribute('data-orig-transform', rawTr);
+      }
+    }
+
     if (layerId) {
       const currentSelected = selectedLayerIdsRef.current || [];
       let newSelectedIds = [layerId];
@@ -6243,7 +6298,16 @@ export default function App() {
   // Dynamic Icon Packs collection (supports current Stickman and future packs automatically)
   const availablePacks = useMemo(() => {
     const fromElements = elements.map(item => item.pack).filter(Boolean);
-    const defaultPacks = ['Stickman', 'Tech Gadgets', 'Badges & Emojis', 'UI & Buttons'];
+    const defaultPacks = [
+      'Stickman',
+      'Tech Gadgets',
+      'Badges & Emojis',
+      'UI & Buttons',
+      'Doodles & Markers',
+      'Social Media',
+      'Neon & Cyberpunk',
+      'Indian Culture & Festivals'
+    ];
     return Array.from(new Set([...defaultPacks, ...fromElements]));
   }, [elements]);
 
@@ -6657,6 +6721,53 @@ export default function App() {
     setRedoStack([]);
   };
 
+  const handleOpenGraphicInStudio = (svgCode, title = 'Graphic Maker Design') => {
+    setSelectedAsset({
+      id: `graphic_maker_${Date.now()}`,
+      title: title || 'Custom Graphic',
+      category: 'Graphic Maker',
+      svgCode: svgCode,
+      originalSvgCode: svgCode,
+      isEmptyCanvas: false
+    });
+    setActiveStyleMode('original');
+    setLayerTransforms({});
+    setLayerStyles({});
+    setDeletedLayerIds([]);
+    setDuplicatedLayers([]);
+    setLayerGroups({});
+    setLayerOrder([]);
+    setCustomCanvasObjects([]);
+    setAdjustments({
+      ...DEFAULT_ADJUSTMENTS,
+      colorReplacements: {}
+    });
+    setSelectedLayerId(null);
+    setSelectedLayerIds([]);
+    setTransformBox(null);
+    setIconWidth(512);
+    setIconHeight(512);
+    setLockAspectRatio(true);
+    setAspectRatio(1);
+    setStrokeMultiplier(1);
+    setStrokeColorMode('auto');
+    setCustomStrokeColor('#38bdf8');
+    setBgShape('none');
+    setBgShapeColor('#1e293b');
+    setActiveSelectedColor(null);
+    setIsLayersListExpanded(false);
+    setStudioTab('colors');
+    setIsStudioPanelOpen(false);
+    targetZoomRef.current = 1;
+    currentZoomRef.current = 1;
+    targetPanRef.current = { x: 0, y: 0 };
+    canvasPanRef.current = { x: 0, y: 0 };
+    setUndoStack([]);
+    setRedoStack([]);
+    setActiveTab('browse');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   // Keyboard shortcut listener for Ctrl+Z (Undo) and Ctrl+Y / Ctrl+Shift+Z (Redo)
   useEffect(() => {
     const handleKeyDown = (e) => {
@@ -6814,31 +6925,11 @@ export default function App() {
     return { category: category || 'UI Icons', assetType: 'filled', note: '' };
   };
 
-  // Normalizes SVG attributes: injects missing viewBox from width/height and ensures xmlns
+  // Universal SVG Normalizer: Standardizes viewBox, xmlns, removes hardcoded limits,
+  // flattens CSS rules & inline styles into presentation attributes, scopes IDs, and defaults missing fills.
   const normalizeSvgAttributes = (svgStr) => {
     if (!svgStr || typeof svgStr !== 'string') return svgStr;
-    let res = svgStr.trim();
-
-    // 1. Ensure xmlns exists
-    if (!res.includes('xmlns=')) {
-      res = res.replace(/<svg\b/i, '<svg xmlns="http://www.w3.org/2000/svg"');
-    }
-
-    // 2. If no viewBox, construct viewBox from width and height
-    const hasViewBox = /viewBox=["'][^"']+["']/i.test(res);
-    if (!hasViewBox) {
-      const widthMatch = res.match(/\bwidth=["']([0-9.]+)(?:px)?["']/i);
-      const heightMatch = res.match(/\bheight=["']([0-9.]+)(?:px)?["']/i);
-      if (widthMatch && heightMatch) {
-        const w = parseFloat(widthMatch[1]);
-        const h = parseFloat(heightMatch[1]);
-        if (w > 0 && h > 0) {
-          res = res.replace(/<svg\b/i, `<svg viewBox="0 0 ${w} ${h}"`);
-        }
-      }
-    }
-
-    return res;
+    return normalizeAndSanitizeSvg(svgStr);
   };
 
   // Smart SVG & HTML Extractor - handles SVG tags of any size, HTML snippets, and data URIs
@@ -7075,7 +7166,7 @@ export default function App() {
 
     const reader = new FileReader();
     reader.onload = (e) => {
-      const code = e.target.result;
+      const code = normalizeAndSanitizeSvg(e.target.result);
       setSvgInput(code);
 
       const detection = detectSvgDetails(code, file.name);
@@ -7112,7 +7203,7 @@ export default function App() {
       const reader = new FileReader();
 
       reader.onload = (e) => {
-        const svgContent = e.target.result;
+        const svgContent = normalizeAndSanitizeSvg(e.target.result);
         loadedFiles.push({
           id: 'bulk-' + Math.random().toString(36).substr(2, 9),
           file,
@@ -7323,7 +7414,8 @@ export default function App() {
   const handlePublishSvg = async (e) => {
     if (e && e.preventDefault) e.preventDefault();
 
-    const cleanSvg = extractSvgFromAnyContent(svgInput) || svgInput.trim();
+    const rawExtracted = extractSvgFromAnyContent(svgInput) || svgInput.trim();
+    const cleanSvg = rawExtracted ? normalizeAndSanitizeSvg(rawExtracted) : '';
     if (!cleanSvg) {
       setFormError('Please paste or provide valid SVG code before publishing.');
       setTimeout(() => setFormError(''), 5000);
@@ -8205,6 +8297,7 @@ export default function App() {
     <div className={`min-h-screen flex flex-col font-sans transition-colors duration-200 selection:bg-blue-500 selection:text-white w-full max-w-full overflow-x-clip ${appTheme === 'dark' ? 'bg-[#121316] text-slate-100' : 'bg-slate-50 text-slate-900'
       }`}>
       {/* Top Bar */}
+      {!selectedAsset && activeTab !== 'creator-studio' && (
       <header className={`app-header-main border-b sticky top-0 z-40 px-3 sm:px-6 py-3 sm:py-4 backdrop-blur transition-colors w-full max-w-full overflow-hidden ${appTheme === 'dark' ? 'border-[#1f2128] bg-[#121316]/95' : 'border-slate-200 bg-white/90 shadow-sm'
         }`}>
         <div className="max-w-[1780px] w-full mx-auto flex items-center justify-between min-w-0">
@@ -8212,17 +8305,17 @@ export default function App() {
             <div
               onClick={() => setActiveTab('browse')}
               className="cursor-pointer relative group flex-shrink-0"
-              title="Iconderry Home"
+              title="Vectorderry Home"
             >
               <img
                 src="/app-icon.png"
-                alt="Iconderry Logo"
+                alt="Vectorderry Logo"
                 className="h-9 w-9 sm:h-10 sm:w-10 rounded-xl object-cover shadow-lg shadow-purple-600/30 border border-white/20 transition-all duration-200 group-hover:scale-105 group-hover:shadow-purple-500/50"
               />
             </div>
             <div>
               <h1 className={`text-base sm:text-lg font-bold tracking-wide flex items-center gap-1.5 sm:gap-2 ${appTheme === 'dark' ? 'text-white' : 'text-slate-900'}`}>
-                Iconderry
+                Vectorderry
               </h1>
               <p className={`hidden md:block text-xs ${appTheme === 'dark' ? 'text-slate-400' : 'text-slate-500'}`}>Advanced Visual Grading &bull; 8K Multi-Format Engine</p>
             </div>
@@ -8254,6 +8347,18 @@ export default function App() {
                   }`}
               >
                 <LayoutGrid className="w-3.5 h-3.5" /> <span>Gallery</span>
+              </button>
+              <button
+                onClick={() => setActiveTab('creator-studio')}
+                className={`flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 rounded-lg text-xs font-semibold transition relative cursor-pointer ${activeTab === 'creator-studio'
+                  ? 'bg-gradient-to-r from-pink-600 via-rose-600 to-amber-500 text-white shadow-md shadow-pink-600/30'
+                  : appTheme === 'dark' ? 'text-pink-400 hover:text-white hover:bg-pink-950/40' : 'text-pink-600 hover:text-pink-800 hover:bg-pink-50'
+                  }`}
+                title="Creator Studio: YouTube Thumbnail, Sticker & Graphic Maker"
+              >
+                <Sparkles className="w-3.5 h-3.5 text-amber-300 animate-pulse" />
+                <span>Graphic Maker</span>
+                <span className="px-1.5 py-0.2 rounded text-[9px] font-black bg-gradient-to-r from-amber-300 to-rose-400 text-slate-950 tracking-wider">NEW</span>
               </button>
               <button
                 onClick={() => setActiveTab('blog')}
@@ -8288,7 +8393,7 @@ export default function App() {
                 type="button"
                 onClick={() => setActiveTab('admin')}
                 className="flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-bold tracking-wide bg-blue-600 hover:bg-blue-500 text-white shadow-md shadow-blue-600/35 border border-blue-400/40 transition-all cursor-pointer active:scale-95"
-                title="Upload elements to Iconderry"
+                title="Upload elements to Vectorderry"
               >
                 <UploadCloud className="w-3.5 h-3.5" />
                 <span>UPLOAD</span>
@@ -8354,7 +8459,7 @@ export default function App() {
                     }`}>
                       <div className="px-3 py-2 border-b border-slate-800/80 mb-1">
                         <p className="text-xs font-bold truncate text-white">
-                          {authUser.user_metadata?.full_name || 'Iconderry Creator'}
+                          {authUser.user_metadata?.full_name || 'Vectorderry Creator'}
                         </p>
                         <p className="text-[11px] text-slate-400 truncate">
                           {authUser.email}
@@ -8408,6 +8513,7 @@ export default function App() {
           </div>
         </div>
       </header>
+      )}
 
 
       {/* Main Page Area */}
@@ -9427,6 +9533,21 @@ export default function App() {
               handleOpenEmptyStudio();
             }}
           />
+        ) : activeTab === 'creator-studio' ? (
+          <div className="fixed inset-0 z-50 flex flex-col w-full h-full max-w-full max-h-full overflow-hidden select-none">
+            <CreatorStudioView
+              elements={elements}
+              appTheme={appTheme}
+              onBack={() => navigateToTab('browse')}
+              onOpenStudio={(svgCode, title) => {
+                if (svgCode) {
+                  handleOpenGraphicInStudio(svgCode, title);
+                } else {
+                  handleOpenEmptyStudio();
+                }
+              }}
+            />
+          </div>
         ) : (
           /* Browse Gallery with Left Sidebar Categories/Filters */
           <>
@@ -9607,6 +9728,10 @@ export default function App() {
                       if (cat === 'Social Glass') return <MessageSquarePlus className="w-3.5 h-3.5 flex-shrink-0 text-blue-400" />;
                       if (cat === 'Illustrations') return <Palette className="w-3.5 h-3.5 flex-shrink-0" />;
                       if (cat === 'Awards') return <Zap className="w-3.5 h-3.5 flex-shrink-0" />;
+                      if (cat === 'Doodles & Markers') return <Highlighter className="w-3.5 h-3.5 flex-shrink-0 text-amber-400" />;
+                      if (cat === 'Social Media') return <MessageSquarePlus className="w-3.5 h-3.5 flex-shrink-0 text-rose-400" />;
+                      if (cat === 'Neon & Cyberpunk') return <Zap className="w-3.5 h-3.5 flex-shrink-0 text-cyan-400" />;
+                      if (cat === 'Indian Culture') return <Sun className="w-3.5 h-3.5 flex-shrink-0 text-orange-400" />;
                       return <Tag className="w-3.5 h-3.5 flex-shrink-0" />;
                     };
 
@@ -10179,8 +10304,8 @@ export default function App() {
       )}
       </main>
 
-      {/* Website Footer (Hidden in APK app and on mobile view) */}
-      {!isNativeApp && isDesktopScreen && (
+      {/* Website Footer (Hidden in APK app, Creator Studio, and on mobile view) */}
+      {!isNativeApp && isDesktopScreen && !selectedAsset && activeTab !== 'creator-studio' && (
         <footer className={`border-t mt-12 py-10 transition-colors ${appTheme === 'dark' ? 'bg-[#121316] border-[#1f2128] text-slate-400' : 'bg-white border-slate-200 text-slate-600'
           }`}>
         <div className="max-w-[1780px] mx-auto px-4 sm:px-6 lg:px-8">
@@ -10188,9 +10313,9 @@ export default function App() {
             {/* Brand Col */}
             <div className="space-y-3 md:col-span-2">
               <div className="flex items-center gap-2">
-                <img src="/app-icon.png" alt="Iconderry" className="w-7 h-7 rounded-lg shadow-sm" />
+                <img src="/app-icon.png" alt="Vectorderry" className="w-7 h-7 rounded-lg shadow-sm" />
                 <span className={`text-base font-black tracking-tight ${appTheme === 'dark' ? 'text-white' : 'text-slate-900'}`}>
-                  Icon<span className="text-cyan-500">derry</span>
+                  Vector<span className="text-cyan-500">derry</span>
                 </span>
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 font-bold">
                   v2.4 PRO
@@ -10234,7 +10359,7 @@ export default function App() {
                 </li>
                 <li>
                   <button onClick={() => navigateToTab('about')} className="hover:text-cyan-400 transition">
-                    About Iconderry
+                    About Vectorderry
                   </button>
                 </li>
               </ul>
@@ -10262,7 +10387,7 @@ export default function App() {
 
           <div className={`pt-6 border-t flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] ${appTheme === 'dark' ? 'border-slate-800 text-slate-500' : 'border-slate-100 text-slate-400'
             }`}>
-            <p>&copy; {new Date().getFullYear()} Iconderry Studio. Crafted for creators &amp; developers.</p>
+            <p>&copy; {new Date().getFullYear()} Vectorderry Studio. Crafted for creators &amp; developers.</p>
             <div className="flex items-center gap-4">
               <span>Zero tracking cookies</span>
               <span>&bull;</span>
@@ -11106,7 +11231,7 @@ export default function App() {
                       clipPath: bgShape === 'hexagon' ? 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)' : 'none',
                       border: bgShape !== 'none' && bgShapeBorder > 0 ? `${bgShapeBorder}px solid ${bgShapeBorderColor}` : 'none'
                     }}
-                    className={`flex items-center justify-center interactive-svg-canvas select-none overflow-visible [&>svg]:w-full [&>svg]:h-full [&>svg]:block [shape-rendering:geometricPrecision] [text-rendering:geometricPrecision] ${bgShape !== 'none' ? 'shadow-2xl' : ''
+                    className={`flex items-center justify-center interactive-svg-canvas select-none overflow-visible [&>svg]:w-full [&>svg]:h-full [&>svg]:block [&>svg]:overflow-visible [shape-rendering:geometricPrecision] [text-rendering:geometricPrecision] ${bgShape !== 'none' ? 'shadow-2xl' : ''
                       } ${studioTab === 'draw' ? 'pointer-events-none' : 'cursor-pointer'}`}
                     dangerouslySetInnerHTML={{ __html: currentPreviewSvg }}
                   />
@@ -16975,7 +17100,7 @@ export default function App() {
                 </p>
                 <button
                   onClick={() => {
-                    if (window.confirm('Kya aap default Iconderry icon library ko reload/reset karna chahte hain?')) {
+                    if (window.confirm('Kya aap default Vectorderry library ko reload/reset karna chahte hain?')) {
                       const fresh = INITIAL_ELEMENTS.map(el => ({ ...el, downloads: el.downloads || 0 }));
                       setElements(fresh);
                       localStorage.setItem('iconderry_assets', JSON.stringify(fresh));
@@ -16998,7 +17123,7 @@ export default function App() {
             <div className={`mt-6 pt-4 border-t flex items-center justify-between ${appTheme === 'dark' ? 'border-slate-800' : 'border-slate-100'
               }`}>
               <span className={`text-[11px] ${appTheme === 'dark' ? 'text-slate-500' : 'text-slate-400'}`}>
-                Iconderry Studio &bull; Pro Suite v2.4
+                Vectorderry Studio &bull; Pro Suite v2.4
               </span>
               <button
                 onClick={() => setIsSettingsOpen(false)}
@@ -17031,7 +17156,7 @@ export default function App() {
                 </div>
                 <div className={`p-3 rounded-xl border text-xs leading-relaxed space-y-2 ${appTheme === 'dark' ? 'bg-slate-900/80 border-slate-800 text-slate-300' : 'bg-slate-50 border-slate-200 text-slate-700'
                   }`}>
-                  <p><strong>100% Free &amp; Royalty-Free:</strong> All icons customized or downloaded on Iconderry can be used freely in personal and commercial projects without any license fee.</p>
+                  <p><strong>100% Free &amp; Royalty-Free:</strong> All vectors customized or downloaded on Vectorderry can be used freely in personal and commercial projects without any license fee.</p>
                   <p><strong>Allowed:</strong> Websites, web apps, iOS/Android mobile apps, marketing graphics, presentations, social media, printed merchandise, and UI design kits.</p>
                   <p><strong>Attribution:</strong> Attribution is appreciated but not mandatory.</p>
                 </div>
@@ -17045,7 +17170,7 @@ export default function App() {
                 </div>
                 <div className={`p-3 rounded-xl border text-xs leading-relaxed space-y-2 ${appTheme === 'dark' ? 'bg-slate-900/80 border-slate-800 text-slate-300' : 'bg-slate-50 border-slate-200 text-slate-700'
                   }`}>
-                  <p><strong>Zero Tracking:</strong> Iconderry does not sell personal data, inject third-party ad trackers, or log your vector designs.</p>
+                  <p><strong>Zero Tracking:</strong> Vectorderry does not sell personal data, inject third-party ad trackers, or log your vector designs.</p>
                   <p><strong>Local Storage:</strong> Your preferences and favorite items are stored securely inside your browser's local storage.</p>
                   <p><strong>Cloud Assets:</strong> Community assets are served securely via cloud storage for fast global performance.</p>
                 </div>
@@ -17059,7 +17184,7 @@ export default function App() {
                 </div>
                 <div className={`p-3 rounded-xl border text-xs leading-relaxed space-y-2 ${appTheme === 'dark' ? 'bg-slate-900/80 border-slate-800 text-slate-300' : 'bg-slate-50 border-slate-200 text-slate-700'
                   }`}>
-                  <p>Iconderry provides vector icon generation, styling, and export tools "as is".</p>
+                  <p>Vectorderry provides vector generation, styling, and export tools "as is".</p>
                   <p>Users are responsible for ensuring any custom SVG assets uploaded do not violate third-party trademarks or copyrights.</p>
                 </div>
               </div>
@@ -17068,12 +17193,12 @@ export default function App() {
             {activeLegalModal === 'about' && (
               <div className="space-y-4">
                 <div className="flex items-center gap-2 text-cyan-400 font-bold text-base">
-                  <Info className="w-5 h-5" /> About Iconderry
+                  <Info className="w-5 h-5" /> About Vectorderry
                 </div>
                 <div className={`p-3 rounded-xl border text-xs leading-relaxed space-y-2 ${appTheme === 'dark' ? 'bg-slate-900/80 border-slate-800 text-slate-300' : 'bg-slate-50 border-slate-200 text-slate-700'
                   }`}>
-                  <p><strong>Iconderry</strong> is built for creators, software engineers, and product designers who need fast, pixel-perfect, and customizable vector graphics.</p>
-                  <p>Unlike traditional static icon libraries, Iconderry provides a full-featured real-time vector studio with 29+ material shaders, granular filter color grading, custom stroke weights, and app icon squircle badges.</p>
+                  <p><strong>Vectorderry</strong> is built for creators, software engineers, and product designers who need fast, pixel-perfect, and customizable vector graphics.</p>
+                  <p>Unlike traditional static icon libraries, Vectorderry provides a full-featured real-time vector studio with 29+ material shaders, granular filter color grading, custom stroke weights, and app icon squircle badges.</p>
                 </div>
               </div>
             )}
@@ -17488,7 +17613,7 @@ export default function App() {
                   )}
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold tracking-tight text-white">Iconderry Render Engine</h4>
+                  <h4 className="text-sm font-bold tracking-tight text-white">Vectorderry Render Engine</h4>
                   <p className="text-[11px] text-cyan-400 font-medium truncate max-w-[190px]">
                     {exportProgress.details || 'Processing high-res output'}
                   </p>
@@ -17543,7 +17668,8 @@ export default function App() {
         </div>
       )}
 
-      {/* Native Mobile Bottom Navigation Bar (Visible only on mobile/tablet < 768px) */}
+      {/* Native Mobile Bottom Navigation Bar (Visible only on mobile/tablet < 768px, hidden in Studio/CreatorStudio) */}
+      {!selectedAsset && activeTab !== 'creator-studio' && (
       <nav 
         aria-label="Mobile Navigation"
         className={`md:hidden fixed bottom-0 left-0 right-0 z-40 border-t backdrop-blur-xl px-3 py-1.5 flex items-center justify-around shadow-[0_-10px_25px_-5px_rgba(0,0,0,0.3)] ${
@@ -17640,6 +17766,7 @@ export default function App() {
           <span className="text-[10px] mt-0.5">Settings</span>
         </button>
       </nav>
+      )}
 
       {/* High-Converting Asset Detail Showcase Modal */}
       {detailModalAsset && (

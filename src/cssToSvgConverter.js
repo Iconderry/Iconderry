@@ -397,13 +397,17 @@ export function convertCssToSvg(rawInput, preferredTitle = '') {
         overflow: visible;
         ${scaleVal !== 1 ? `transform: scale(${scaleVal}); transform-origin: center center;` : ''}
       }
+      foreignObject, foreignObject * {
+        overflow: visible !important;
+      }
       ${cssBlock}
     `;
 
-    // Construct the clean standard 200x200 SVG with ForeignObject (matching viewBox 0 0 200 200)
+    // Construct the clean standard 200x200 SVG with expanded ForeignObject viewport
+    // (x="-800" y="-800" width="1800" height="1800" allows layers to be freely dragged or scaled anywhere without viewport clipping)
     const svgCode = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%" style="overflow: visible;">
-  <foreignObject x="0" y="0" width="200" height="200" style="overflow: visible; pointer-events: none;">
-    <div xmlns="http://www.w3.org/1999/xhtml" data-css-wrapper="true" class="${rootContainerClass} css_preview_root" style="width: 200px; height: 200px; position: relative; overflow: visible; display: flex; align-items: center; justify-content: center; pointer-events: none;">
+  <foreignObject x="-800" y="-800" width="1800" height="1800" style="overflow: visible; pointer-events: none;">
+    <div xmlns="http://www.w3.org/1999/xhtml" data-css-wrapper="true" class="${rootContainerClass} css_preview_root" style="width: 200px; height: 200px; position: absolute; left: 800px; top: 800px; overflow: visible; display: flex; align-items: center; justify-content: center; pointer-events: none;">
       <style>
 ${finalScopedCss}
       </style>
@@ -456,15 +460,23 @@ export function normalizeForeignObjectSvg(svgCode) {
     updated = updated.replace(/<\/div>\s*<\/foreignObject>/gi, '</foreignObject>');
   }
 
-  // 3. Normalize foreignObject to standard 200x200 viewBox coordinates
-  updated = updated.replace(/<foreignObject\b[^>]*>/gi, '<foreignObject x="0" y="0" width="200" height="200" style="overflow: visible; pointer-events: none;">');
+  // 3. Normalize foreignObject to expanded coordinates so dragged/transformed layers never hit viewport boundaries
+  updated = updated.replace(/<foreignObject\b[^>]*>/gi, '<foreignObject x="-800" y="-800" width="1800" height="1800" style="overflow: visible; pointer-events: none;">');
 
-  // 4. Clean css_preview_root inline style back to centered relative 200x200
+  // 4. Clean css_preview_root inline style to centered absolute 200x200 offset at (800, 800)
   if (/css_preview_root/i.test(updated)) {
     updated = updated.replace(/<div\b([^>]*?class=["'][^"']*css_preview_root[^"']*["'][^>]*)>/gi, (match, attrs) => {
       let cleanAttrs = attrs.replace(/\bstyle="[^"]*"/gi, '').trim();
-      return `<div ${cleanAttrs} style="width: 200px; height: 200px; position: relative; overflow: visible; display: flex; align-items: center; justify-content: center; pointer-events: none;">`;
+      return `<div ${cleanAttrs} style="width: 200px; height: 200px; position: absolute; left: 800px; top: 800px; overflow: visible; display: flex; align-items: center; justify-content: center; pointer-events: none;">`;
     });
+  }
+
+  // 4.5. Remove any container overflow clipping so layers can be freely dragged outside cards
+  updated = updated.replace(/\boverflow\s*:\s*(hidden|clip)/gi, 'overflow: visible');
+  updated = updated.replace(/\boverflow-[xy]\s*:\s*(hidden|clip)/gi, 'overflow: visible');
+  updated = updated.replace(/\boverflow-hidden\b/gi, 'overflow-visible');
+  if (updated.includes('<style>') && !updated.includes('foreignObject * { overflow: visible !important; }')) {
+    updated = updated.replace('<style>', '<style>\n      foreignObject, foreignObject * { overflow: visible !important; }');
   }
 
   // 5. Clean css_preview_scaler

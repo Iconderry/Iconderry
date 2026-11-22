@@ -1,6 +1,6 @@
 {
-  "appId": "com.iconderry.app",
-  "appName": "Iconderry",
+  "appId": "com.vectorderry.app",
+  "appName": "Vectorderry",
   "webDir": "dist",
   "bundledWebRuntime": false,
   "android": {

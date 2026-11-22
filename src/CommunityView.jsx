@@ -6,7 +6,7 @@ import {
 
 const COMMUNITY_FAQ = [
   {
-    q: 'How long does it take for requested icons to be added to Iconderry?',
+    q: 'How long does it take for requested icons to be added to Vectorderry?',
     a: 'We review community suggestions weekly! High-demand requests (such as our 120+ Stickmen collection and custom shader styles) are prioritized and usually rolled out in upcoming weekly drops.'
   },
   {
@@ -15,11 +15,11 @@ const COMMUNITY_FAQ = [
   },
   {
     q: 'Will requested icons be free for me and everyone else?',
-    a: 'Yes, 100%. All community-requested vectors are published under the Iconderry Free Commercial License for the entire world to use royalty-free in personal and commercial apps.'
+    a: 'Yes, 100%. All community-requested vectors are published under the Vectorderry Free Commercial License for the entire world to use royalty-free in personal and commercial apps.'
   },
   {
     q: 'Can I contribute my own SVGs or suggest modifications?',
-    a: 'Absolutely! You can upload your own SVGs directly into Iconderry Studio for custom styling, or reach out to our team at iconderrysupport@gmail.com to contribute to our official catalog.'
+    a: 'Absolutely! You can upload your own SVGs directly into Vectorderry Studio for custom styling, or reach out to our team at vectorderrysupport@gmail.com to contribute to our official catalog.'
   }
 ];
 
@@ -123,7 +123,7 @@ export default function CommunityView({ appTheme = 'dark', onOpenStudio }) {
                 </div>
                 <h3 className="text-base font-bold text-emerald-400">Request Received Successfully!</h3>
                 <p className="text-xs text-slate-300 leading-relaxed max-w-sm mx-auto">
-                  Thank you for contributing to Iconderry. Your icon request has been added to our design roadmap.
+                  Thank you for contributing to Vectorderry. Your icon request has been added to our design roadmap.
                 </p>
                 <button
                   type="button"
@@ -269,7 +269,7 @@ export default function CommunityView({ appTheme = 'dark', onOpenStudio }) {
                 </div>
                 <div className="text-xs">
                   <div className="text-slate-400">Direct Support</div>
-                  <div className="font-mono font-semibold text-cyan-400">iconderrysupport@gmail.com</div>
+                  <div className="font-mono font-semibold text-cyan-400">vectorderrysupport@gmail.com</div>
                 </div>
               </div>
             </div>

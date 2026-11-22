@@ -398,7 +398,7 @@ export default function BlogView({ appTheme = 'light', onOpenStudio, onSelectCat
                   Ready to test these techniques?
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 max-w-md">
-                  Jump into Iconderry Studio to edit multi-layer colors, apply 3D lighting, and download optimized SVG and 8K PNG assets for your web projects.
+                  Jump into Vectorderry Studio to edit multi-layer colors, apply 3D lighting, and download optimized SVG and 8K PNG assets for your web projects.
                 </p>
               </div>
               <button
@@ -406,7 +406,7 @@ export default function BlogView({ appTheme = 'light', onOpenStudio, onSelectCat
                 className="w-full sm:w-auto px-6 py-3 rounded-2xl font-bold text-sm bg-gradient-to-r from-cyan-400 to-blue-500 text-slate-950 shadow-lg shadow-cyan-500/30 hover:scale-105 transition-all flex items-center justify-center gap-2 cursor-pointer flex-shrink-0"
               >
                 <Sparkles className="w-4 h-4" />
-                <span>Open Iconderry Studio</span>
+                <span>Open Vectorderry Studio</span>
               </button>
             </div>
           </div>
@@ -454,7 +454,7 @@ export default function BlogView({ appTheme = 'light', onOpenStudio, onSelectCat
         <div className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-[#0e2736] text-[#38bdf8] border border-cyan-800/40 mb-4 shadow-sm">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Iconderry Design & Engineering Journal</span>
+            <span>Vectorderry Design & Engineering Journal</span>
           </div>
 
           <h1 className={`text-3xl sm:text-5xl font-black tracking-tight mb-4 ${appTheme === 'dark' ? 'text-white' : 'text-slate-900'}`}>

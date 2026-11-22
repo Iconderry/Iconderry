@@ -326,7 +326,7 @@ export default function SettingsView({
 
           <div className="space-y-3">
             <p className={`text-xs leading-relaxed ${appTheme === 'dark' ? 'text-slate-400' : 'text-slate-600'}`}>
-              Iconderry uses browser IndexedDB and offline caching to store vector assets without eating device memory. You can reset to the original default library at any time.
+              Vectorderry uses browser IndexedDB and offline caching to store vector assets without eating device memory. You can reset to the original default library at any time.
             </p>
 
             {resetConfirmOpen ? (
@@ -378,12 +378,12 @@ export default function SettingsView({
             <div className="flex items-center gap-3.5">
               <img
                 src="/app-icon.png"
-                alt="Iconderry Icon"
+                alt="Vectorderry Icon"
                 className="w-12 h-12 rounded-2xl object-cover shadow-lg shadow-purple-600/30 border border-white/20 flex-shrink-0"
               />
               <div>
                 <h3 className="text-sm sm:text-base font-bold flex items-center gap-2">
-                  <span>Iconderry Pro Suite</span>
+                  <span>Vectorderry Pro Suite</span>
                   <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
                     v2.4
                   </span>

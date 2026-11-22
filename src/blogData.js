@@ -1,6 +1,7 @@
 // Blog content data for Iconderry articles, guides, and SEO-ranking tutorials
 export const BLOG_CATEGORIES = [
   'All',
+  'Video & Motion',
   'Developer Guides',
   'Design Trends',
   'Studio Tutorials',
@@ -631,6 +632,267 @@ When your design is finalized:
   - **SVG**: For interactive web applications.
   - **PNG @ 4x (1024px or 4096px)**: For iOS / Android app store assets and marketing pitch decks.
   - **Transparent WebP**: For ultra-compact modern web performance.
+    `
+  },
+  {
+    id: 'best-free-svg-stickman-for-video-editing',
+    slug: 'best-free-svg-stickman-for-video-editing',
+    title: "Best Free SVG Stickman for Video Editing: Transparent Vectors for Premiere, DaVinci & CapCut (2026)",
+    excerpt: "Looking for free, high-resolution stickman SVG vectors for your YouTube videos, Reels, or explainers? Discover 120+ royalty-free stickman poses and how to animate them in Premiere Pro, DaVinci Resolve, and CapCut without quality loss.",
+    category: 'Video & Motion',
+    author: {
+      "name": "Iconderry Motion Lab",
+      "role": "Video Production & Animation",
+      "avatar": "/app-icon.png"
+},
+    publishedAt: 'October 6, 2026',
+    readTime: '8 min read',
+    tags: ["Stickman SVG","Video Editing","Premiere Pro","DaVinci Resolve","CapCut","Motion Graphics","Free Download"],
+    coverGradient: 'from-amber-500 via-orange-600 to-red-600',
+    coverImage: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&auto=format&fit=crop&q=80',
+    coverIcon: 'Film',
+    content: `
+### Why Stickman Vectors Are Dominating Modern Video Content
+
+Over the past two years, simple black silhouette stickman figures have exploded across YouTube finance explainers, productivity essays, tech breakdown reels, and TikTok storytelling channels. Channels like *Casually Explained*, *MinutePhysics*, *CGP Grey*, and modern motion design creators rely on stickman characters to turn complex abstract thoughts into hilarious, high-retention visual hooks.
+
+Unlike heavy 3D character rigs or complex raster illustrations, **SVG stickman vectors** offer three massive superpowers to video editors:
+1. **Zero Pixelation at Any Zoom Level**: Zoom into a stickman's eye or hands by 800% in 4K or 8K timelines with zero blur.
+2. **Transparent Alpha Channels by Default**: Drop vector SVGs directly over gameplay footage, dark gradients, or b-roll without tedious green-screen keying.
+3. **Instant Color & Pose Customization**: Re-color individual limbs, swap props (laptop, barbell, shield, coffee cup), and animate layers independently.
+
+![Professional Video Editing Timeline with Vector Motion Assets](https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1000&auto=format&fit=crop&q=80)
+
+---
+
+### Software Compatibility: How Video Editors Handle SVG Vectors
+
+Before importing vector assets into your timeline, here is how today's leading editing suites handle SVG and high-resolution vector formats:
+
+| Editing Software | Direct SVG Support | Recommended Vector Pipeline | Best Use-Case |
+|---|---|---|---|
+| **Adobe Premiere Pro** | Direct SVG import (v24+) or PNG @ 4K | Import master SVG directly or render 4096px PNG | Talking head b-roll, text pop-ins |
+| **DaVinci Resolve / Fusion** | Fusion SVG loader / Shape Nodes | Import SVG via Fusion Page -> Merge Node | Cinematic grading, motion tracking |
+| **Adobe After Effects** | Native Vector Shapes (.ai / .svg) | Right-click -> "Create Shapes from Vector Layer" | Custom limb rigging & walk cycles |
+| **CapCut Desktop & Mobile** | Transparent PNG @ 4K (from SVG) | Export 4K PNG from Iconderry Studio with transparent alpha | Viral TikToks, Shorts, Reels |
+| **Final Cut Pro (FCPX)** | SVG Motion Templates / PNG | Drag-and-drop 4K transparent PNG or Motion rig | Fast YouTube editorial turnarounds |
+
+---
+
+### Where to Find 120+ Free Stickman SVG Vectors with Commercial License
+
+Finding consistent stickman figures online is usually frustrating: most packs on generic stock sites mix different head sizes, stroke thicknesses, and watermarks.
+
+In **Iconderry's Stickman Pack**, you get **120+ completely unique, production-grade vector stickmen** designed on a unified optical coordinate grid:
+
+- **Sports & Athletics**: Skateboarding, skiing, snowboarding, surfing, rock climbing, boxing, karate high kick, pull-ups, badminton smash, and swimming.
+- **Professions & Daily Life**: Firefighter with hose, police officer, programmer typing, waiter, chef, barista pouring coffee, electrician, teacher at chalkboard.
+- **Modern Digital & Lifestyle**: VR headset gamer, drone pilot, eating ramen noodles, carrying shopping bags, headphones listening to music, vlogger with selfie stick.
+- **High-Emotion Gestures**: Screaming in horror, laughing holding belly, sneaking on tiptoe, slipping backward, pulling heavy ropes, victory dancing.
+
+> **Pro Tip for Video Creators**: Every single stickman in Iconderry is 100% free for both personal and commercial YouTube monetization. You don't need to put awkward attribution links in your video description.
+
+![Creative Storyboard and Character Concept Design](https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=1000&auto=format&fit=crop&q=80)
+
+---
+
+### Step-by-Step: How to Animate Stickman SVGs in Premiere Pro & DaVinci Resolve
+
+#### Workflow 1: Fast "Pop & Shake" in Adobe Premiere Pro
+1. **Download Your Stickman**: Open Iconderry, select your desired stickman pose, and export as SVG or PNG @ 4K (4096x4096px).
+2. **Import into Project Bin**: Drag the asset onto your video track above your background footage.
+3. **Add Keyframe Scale Pop**:
+   - At frame 0: Scale = 0%
+   - At frame 5: Scale = 115% (Overshoot)
+   - At frame 8: Scale = 100% (Settle)
+4. **Add Sound Effect (SFX)**: Sync the pop animation with a subtle pop or whoosh sound effect for instant audience dopamine.
+
+#### Workflow 2: Puppet Tool Limb Rigging in After Effects
+1. Import your SVG into After Effects.
+2. Right-click the layer and select **Create -> Create Shapes from Vector Layer**.
+3. Select the **Puppet Pin Tool (Ctrl + P)** and place pins on:
+   - Head
+   - Shoulder & Elbow joints
+   - Hip & Knee joints
+4. Animate the pins to create custom waving, pointing, or running motion in seconds!
+
+![Motion Graphics Production Workstation Setup](https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1000&auto=format&fit=crop&q=80)
+
+---
+
+### Google Search FAQs: Stickman Vectors for Creators
+
+#### Q1: Can I monetize YouTube videos that use free SVG stickmen?
+**Yes!** As long as the SVG library provides commercial usage rights (like Iconderry's CC0 / MIT license), you can freely monetize videos on YouTube, Facebook, TikTok, and client commercial ads without copyright strikes.
+
+#### Q2: Should I use SVG or 4K PNG in CapCut?
+For CapCut, the cleanest workflow is to use **Iconderry Studio** to download the stickman as **PNG @ 4K with transparent background**. CapCut handles transparent PNGs at 60fps buttery-smooth without rendering delays.
+
+#### Q3: How do I change the color of a stickman from black to neon or brand colors?
+In Iconderry Studio, simply click on the stickman vector, pick any color preset (such as Cyber Neon, Gold, or Pure White), and download immediately with one click.
+    `
+  },
+  {
+    id: 'how-to-design-icons-for-mobile-apps-masterclass',
+    slug: 'how-to-design-icons-for-mobile-apps-masterclass',
+    title: "How to Design Icons for Mobile Apps: The Complete UI/UX Masterclass (iOS & Android)",
+    excerpt: "Learn the exact end-to-end framework top designers use to craft high-converting mobile app icons. From conceptual brainstorming and grid alignment to squircle geometry, Android adaptive layers, and App Store A/B testing.",
+    category: 'Developer Guides',
+    author: {
+      "name": "Iconderry Design Systems",
+      "role": "Principal Mobile Designer",
+      "avatar": "/app-icon.png"
+},
+    publishedAt: 'October 6, 2026',
+    readTime: '9 min read',
+    tags: ["App Icon Design","Mobile UI","iOS HIG","Android Adaptive","Figma","App Store SEO","Iconderry Studio"],
+    coverGradient: 'from-blue-600 via-indigo-600 to-purple-600',
+    coverImage: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&auto=format&fit=crop&q=80',
+    coverIcon: 'Smartphone',
+    content: `
+### Why App Icon Design Is Your #1 Organic Conversion Funnel
+
+When potential users search for a solution in the Apple App Store or Google Play Store, they do not read your description first. In fact, eye-tracking studies confirm that **users decide whether to tap an app listing in under 250 milliseconds based almost entirely on two visual cues**:
+1. The App Icon
+2. The First 3 Words of the App Title
+
+A well-crafted icon can increase your organic click-through rate (CTR) by **35% to 60%**, while a poorly designed icon will kill downloads even if your underlying code is world-class.
+
+![Mobile App Design and Prototyping on Smartphone Screens](https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1000&auto=format&fit=crop&q=80)
+
+---
+
+### The 5 Golden Rules of High-Converting Mobile App Icons
+
+#### Rule 1: One Single Hero Metaphor
+Do not try to tell your entire app's feature list inside a 1024x1024px square. If your app is a podcast player, focus on a stylized soundwave or vinyl disc—not a microphone plus headphones plus a radio tower plus text. **If everything is important, nothing is recognizable.**
+
+#### Rule 2: High Contrast Silhouette Test (The 48px Blur Check)
+Shrink your icon canvas down to 48x48px and squint your eyes. 
+- Can you still identify the core shape?
+- Does the foreground symbol pop cleanly off the background tile?
+If your glyph dissolves into a muddy blob, simplify your vector paths immediately.
+
+#### Rule 3: Zero Text or Tiny Taglines
+Never place words, version numbers ("v2.0"), or marketing slogans inside an app icon. On actual smartphone screens (especially at 120Hz Retina density), text is completely unreadable and looks like amateur clutter.
+
+#### Rule 4: Respect Platform Native Ergonomics
+- **iOS**: Prefers crisp continuous-curvature squircles, subtle top-down directional lighting, and rich ambient gradients.
+- **Android**: Demands decoupled two-layer Adaptive Icons (foreground + background) that morph smoothly into circles, squircles, or teardrops depending on the user's launcher theme.
+
+#### Rule 5: Test on Diverse Wallpapers
+Your icon will not live on a sterile white Figma artboard. It will sit on neon anime wallpapers, dark OLED backgrounds, photos of puppies, and cluttered home screens. Test your icon over dark, bright, and busy wallpapers to ensure contrast holds up everywhere.
+
+![UI Design Grid, Wireframes and Responsive Mobile Typography](https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1000&auto=format&fit=crop&q=80)
+
+---
+
+### Technical Specifications Matrix: iOS 18+ vs Android 15+
+
+| Spec Parameter | Apple iOS (App Store & Home Screen) | Google Android (Play Store & Adaptive) |
+|---|---|---|
+| **Master Canvas Size** | **1024 × 1024 px** | **512 × 512 px** (Store) / **108 × 108 dp** (APK) |
+| **Export Format** | PNG (24-bit RGB, No Alpha) | PNG (Store) + XML Adaptive Vector (APK) |
+| **Corner Masking** | **DO NOT pre-round!** Export 90° square corners | Handled by OS launcher mask (circle/squircle) |
+| **Safe Zone Boundary** | Keep critical artwork inside center 820px | Keep critical artwork inside center 66 × 66 dp circle |
+| **Color Space** | Display P3 or sRGB | sRGB |
+| **Dark / Tinted Mode** | iOS 18 Dark & Tinted vector variants required | Android 13+ Monochrome Themed Icon (ic_launcher_monochrome) |
+
+---
+
+### Step-by-Step: Designing an App Icon in Iconderry Studio
+
+You don't need expensive 3D rendering software to produce a multi-million-dollar icon. Follow this streamlined workflow:
+
+#### Step 1: Establish the Background Canvas
+Choose a high-authority backdrop gradient in Iconderry Studio:
+- **Fintech / Security**: Deep Sapphire Blue (#0f172a to #1e3a8a)
+- **Creativity / AI**: Electric Violet to Sunset Pink (#8b5cf6 to #ec4899)
+- **Health / Productivity**: Emerald Teal (#059669 to #0ea5e9)
+
+#### Step 2: Select & Scale the Foreground Glyph
+Browse Iconderry's 2,000+ vector elements or drag in your custom SVG logo:
+- Center the glyph within the optical safe zone.
+- Apply a subtle top-lit specular highlight (pure white with 0.85 opacity).
+
+#### Step 3: Add Volumetric 3D Depth & Rim Lighting
+- Switch to the **3D & Studio** tab.
+- Add an extrusion depth of 12px to 20px.
+- Adjust directional lighting so the top edge catches a natural rim glow, creating a physical tactile sensation.
+
+#### Step 4: Export Multi-Platform Bundle
+Download:
+- **Master 1024x1024 PNG**: For App Store Connect.
+- **Master 512x512 PNG**: For Google Play Console.
+- **Transparent SVG**: For web branding, marketing hero sections, and vector favicons.
+
+![Color Palette Matching and Studio Asset Management](https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=1000&auto=format&fit=crop&q=80)
+
+---
+
+### A/B Testing Your App Icon on Google Play & App Store
+
+Never guess which icon converts best. Both major platforms offer native native split testing tools:
+1. **Google Play Store Listing Experiments**: Run up to 4 icon variations simultaneously. Google directs 25% of organic search traffic to each variant and measures real install rates.
+2. **Apple Product Page Optimization (PPO)**: Test up to 3 icon treatments in App Store Connect against your default icon over a 14-day statistical significance window.
+
+> **Growth Hack**: Test one vibrant high-contrast icon versus one minimal monochrome icon. Vibrant icons often win in utility categories, while minimal luxury icons often win in SaaS and finance.
+    `
+  },
+  {
+    id: 'free-svg-silhouettes-for-youtube-thumbnails-and-motion-graphics',
+    slug: 'free-svg-silhouettes-for-youtube-thumbnails-and-motion-graphics',
+    title: "Free SVG Silhouettes for YouTube Thumbnails & Motion Graphics: Boost CTR by 40%",
+    excerpt: "Discover how top YouTubers and motion designers use high-contrast vector silhouettes to create high-CTR thumbnails and viral explainer animations. Download free commercial-use SVG figures.",
+    category: 'Video & Motion',
+    author: {
+      "name": "Iconderry Motion Lab",
+      "role": "Growth & Motion Systems",
+      "avatar": "/app-icon.png"
+},
+    publishedAt: 'October 5, 2026',
+    readTime: '6 min read',
+    tags: ["YouTube Thumbnails","Silhouettes","SVG","Motion Design","High CTR","Video Editing"],
+    coverGradient: 'from-pink-500 via-rose-500 to-amber-500',
+    coverImage: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1200&auto=format&fit=crop&q=80',
+    coverIcon: 'Sparkles',
+    content: `
+### The Science of YouTube Thumbnail Silhouette Psychology
+
+Look at the highest-performing video thumbnails on YouTube right now: from MrBeast and Veritasium to Ali Abdaal and Vox. You will notice a recurring visual pattern: **bold, high-contrast silhouettes placed against clean, uncluttered backgrounds**.
+
+Human visual cognition processes silhouettes faster than textured photographs because the brain instantly identifies the gesture, posture, and emotional urgency without getting distracted by facial wrinkles, clothing fabric, or background noise.
+
+![Content Creator Studio Setup and Thumbnail Production](https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=1000&auto=format&fit=crop&q=80)
+
+---
+
+### 3 High-CTR Thumbnail Techniques Using Vector Silhouettes
+
+#### 1. The White Silhouette Glow Technique
+1. Place your stickman or character silhouette on one side of your 1280x720 thumbnail canvas.
+2. In Photoshop, Canva, or Figma, add an **Outer Glow** or **Drop Shadow** layer style:
+   - Color: Electric Yellow (#facc15) or Neon Cyan (#06b6d4)
+   - Spread: 15%, Size: 40px
+3. This creates an impossible-to-miss visual focal point that draws the user's eye away from competing videos in the YouTube recommendation feed.
+
+#### 2. The Contrast Juxtaposition (David vs Goliath)
+Place a small silhouette stickman facing a giant looming vector monster, clock, dollar bill, or AI brain symbol. This visual conflict triggers intense narrative curiosity ("What happens to him?") and drives clicks.
+
+#### 3. The 3D Vector Sticker Effect
+Using Iconderry Studio:
+- Add a 4px solid white stroke around any silhouette item.
+- Add a soft dark drop shadow underneath.
+- The silhouette now looks like a physical peel-off vinyl sticker slapped onto your thumbnail photo!
+
+---
+
+### Download 120+ Royalty-Free Stickman & Silhouette Vectors
+
+Browse Iconderry's newly updated library of **120+ Stickmen and Silhouettes**:
+- Available in clean **SVG** and **8K PNG**.
+- Zero watermark, zero subscription paywalls, and 100% commercial-use ready.
+- Edit colors, gradients, and 3D tilts directly in your browser before downloading.
     `
   }
 ];

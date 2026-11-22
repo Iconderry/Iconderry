@@ -102,7 +102,7 @@ export default function AboutView({ appTheme = 'dark', onOpenStudio, onOpenLicen
           <p className={`text-base sm:text-lg leading-relaxed ${
             isDark ? 'text-slate-300' : 'text-slate-600'
           }`}>
-            <strong>Iconderry</strong> was built to solve a major problem: designers and software engineers shouldn't have to choose between expensive subscriptions or generic, boring icons. We combined an ultra-fast vector gallery with an in-browser styling studio.
+            <strong>Vectorderry</strong> was built to solve a major problem: designers and software engineers shouldn't have to choose between expensive subscriptions or generic, boring icons. We combined an ultra-fast vector gallery with an in-browser styling studio.
           </p>
         </div>
 
@@ -140,7 +140,7 @@ export default function AboutView({ appTheme = 'dark', onOpenStudio, onOpenLicen
           </div>
 
           <h2 className={`text-2xl sm:text-3xl font-extrabold ${isDark ? 'text-white' : 'text-slate-900'}`}>
-            Why We Created Iconderry
+            Why We Created Vectorderry
           </h2>
 
           <p className="text-sm sm:text-base leading-relaxed">

@@ -56,7 +56,7 @@ export default function PrivacyView({ appTheme = 'dark', onOpenStudio, onOpenTer
           <p className={`text-sm sm:text-base leading-relaxed ${
             isDark ? 'text-slate-400' : 'text-slate-600'
           }`}>
-            Last Updated: October 2026. At <strong>Iconderry</strong>, your privacy and creative freedom are our highest priority. We do not sell your personal data or track your vector creations.
+            Last Updated: October 2026. At <strong>Vectorderry</strong>, your privacy and creative freedom are our highest priority. We do not sell your personal data or track your vector creations.
           </p>
         </div>
 
@@ -83,7 +83,7 @@ export default function PrivacyView({ appTheme = 'dark', onOpenStudio, onOpenTer
           }`}>
             <Lock className="w-6 h-6 text-purple-400 mb-2.5" />
             <h3 className="text-sm font-bold mb-1">Full Creative Ownership</h3>
-            <p className="text-xs text-slate-400">Any SVG, PNG, or GIF graphics you compose and export in Iconderry belong 100% exclusively to you.</p>
+            <p className="text-xs text-slate-400">Any SVG, PNG, or GIF graphics you compose and export in Vectorderry belong 100% exclusively to you.</p>
           </div>
         </div>
 
@@ -98,7 +98,7 @@ export default function PrivacyView({ appTheme = 'dark', onOpenStudio, onOpenTer
               Information We Collect &amp; How It Is Used
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed">
-              Iconderry is designed as a standalone vector graphics tool. You do not need to register an account or provide any personal details to browse our gallery, edit vectors, or download files.
+              Vectorderry is designed as a standalone vector graphics tool. You do not need to register an account or provide any personal details to browse our gallery, edit vectors, or download files.
             </p>
             <ul className="space-y-2 text-xs sm:text-sm list-disc pl-5">
               <li><strong>Local App Data:</strong> Favorite icons, custom stroke preferences, gradient presets, and dark/light mode choices are saved locally on your device via HTML5 LocalStorage and IndexedDB.</li>
@@ -114,14 +114,14 @@ export default function PrivacyView({ appTheme = 'dark', onOpenStudio, onOpenTer
               Android App Permissions (Google Play)
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed">
-              When using the Iconderry Android application, we request only the minimal permissions required for core functionality:
+              When using the Vectorderry Android application, we request only the minimal permissions required for core functionality:
             </p>
             <div className={`p-4 rounded-xl border space-y-2 text-xs font-mono ${
               isDark ? 'bg-slate-900/80 border-slate-800 text-cyan-300' : 'bg-slate-50 border-slate-200 text-cyan-700'
             }`}>
               <p>• <strong>WRITE_EXTERNAL_STORAGE / Download Manager:</strong> Used only when you tap "Download SVG" or "Export PNG" to save the vector artwork to your device's Downloads directory.</p>
               <p>• <strong>INTERNET:</strong> Used to load online community icon packs, blog tutorials, and sync updates.</p>
-              <p>• <strong>NO CAMERA, MICROPHONE, CONTACTS, OR LOCATION:</strong> Iconderry does not access, request, or monitor your location, camera, microphone, or contacts.</p>
+              <p>• <strong>NO CAMERA, MICROPHONE, CONTACTS, OR LOCATION:</strong> Vectorderry does not access, request, or monitor your location, camera, microphone, or contacts.</p>
             </div>
           </section>
 
@@ -148,7 +148,7 @@ export default function PrivacyView({ appTheme = 'dark', onOpenStudio, onOpenTer
               Children’s Privacy (COPPA &amp; Google Families Policy)
             </h2>
             <p className="text-xs sm:text-sm leading-relaxed">
-              Iconderry does not knowingly collect personally identifiable information from children under the age of 13. Our application provides general graphic design tools suitable for all ages without any explicit or adult material.
+              Vectorderry does not knowingly collect personally identifiable information from children under the age of 13. Our application provides general graphic design tools suitable for all ages without any explicit or adult material.
             </p>
           </section>
 
@@ -181,7 +181,7 @@ export default function PrivacyView({ appTheme = 'dark', onOpenStudio, onOpenTer
                 </div>
                 <div>
                   <div className="text-xs font-bold text-white">Developer &amp; Legal Support</div>
-                  <div className="text-xs text-cyan-400 font-mono">iconderrysupport@gmail.com</div>
+                  <div className="text-xs text-cyan-400 font-mono">vectorderrysupport@gmail.com</div>
                 </div>
               </div>
               <button

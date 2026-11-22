@@ -264,6 +264,10 @@ input[type="range"].hue-slider::-webkit-slider-thumb:hover {
 .interactive-svg-canvas,
 .interactive-svg-canvas svg,
 .interactive-svg-canvas svg foreignObject,
+.creator-studio-svg,
+.creator-studio-svg svg,
+.creator-studio-svg g,
+.creator-studio-svg [filter],
 .gallery-card-preview svg,
 [data-gallery-preview] svg {
   overflow: visible !important;
