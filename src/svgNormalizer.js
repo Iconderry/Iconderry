@@ -195,14 +195,23 @@ export function normalizeAndSanitizeSvg(rawSvg, options = {}) {
       // Don't flatten foreignObject styles (HTML elements need CSS)
       if (styleTag.closest('foreignObject')) return;
 
-      const cssText = styleTag.textContent || '';
+      const rawCssText = styleTag.textContent || '';
+      const cssText = rawCssText
+        .replace(/\/\*[\s\S]*?\*\//g, '')
+        .replace(/<!\[CDATA\[/gi, '')
+        .replace(/\]\]>/g, '');
       // Match rules like: .st0 { fill: #231f20; stroke: #ffffff; }
       const ruleRegex = /([^{]+)\{([^}]+)\}/g;
       let match;
+      let allRulesFlattened = true;
 
       while ((match = ruleRegex.exec(cssText)) !== null) {
         const rawSelector = match[1].trim();
         const declarations = match[2].trim();
+        if (!rawSelector || rawSelector.startsWith('@')) {
+          allRulesFlattened = false;
+          continue;
+        }
 
         // Extract properties
         const fillMatch = declarations.match(/(?:^|;)\s*fill\s*:\s*([^;!]+)(?:!important)?/i);
@@ -225,12 +234,12 @@ export function normalizeAndSanitizeSvg(rawSvg, options = {}) {
             if (opacityMatch && !el.hasAttribute('opacity')) el.setAttribute('opacity', opacityMatch[1].trim());
           });
         } catch (_) {
-          // Skip invalid or unsupported CSS selectors
+          allRulesFlattened = false;
         }
       }
 
-      // Remove the style tag if all its visual styling was flattened
-      if (!cssText.includes('@keyframes') && !cssText.includes('@font-face')) {
+      // Remove the style tag only if all its visual styling was safely flattened
+      if (allRulesFlattened && !cssText.includes('@keyframes') && !cssText.includes('@font-face')) {
         styleTag.remove();
       }
     });
@@ -284,9 +293,13 @@ export function normalizeAndSanitizeSvg(rawSvg, options = {}) {
 
       const hasFill = el.hasAttribute('fill');
       const hasStroke = el.hasAttribute('stroke');
+      const inheritedFillEl = !hasFill ? el.parentElement?.closest('[fill]') : null;
+      const inheritedStrokeEl = !hasStroke ? el.parentElement?.closest('[stroke]') : null;
 
-      if (!hasFill && !hasStroke) {
-        // Explicitly set default black so Studio color controller detects it
+      if (!hasFill && inheritedFillEl) {
+        el.setAttribute('fill', inheritedFillEl.getAttribute('fill'));
+      } else if (!hasFill && !hasStroke && !inheritedStrokeEl) {
+        // Explicitly set default black only when neither self nor ancestor defines fill/stroke
         el.setAttribute('fill', '#000000');
       } else if (hasFill && el.getAttribute('fill') === 'currentColor') {
         // If currentColor, make it explicit so palette replacements work seamlessly

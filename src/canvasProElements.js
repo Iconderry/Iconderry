@@ -259,6 +259,38 @@ export function smoothFreehandPath(points) {
 export function injectCanvasObjectsIntoSvg(svgCode, customObjects = [], vbWidth = 512, vbHeight = 512) {
   if (!customObjects || customObjects.length === 0) return svgCode;
 
+  // Parse target SVG's actual viewBox & preserveAspectRatio so stage-space drawings align 1:1
+  let targetVbX = 0, targetVbY = 0, targetVbW = vbWidth, targetVbH = vbHeight;
+  const vbMatch = svgCode.match(/<svg[^>]*\bviewBox\s*=\s*["']([^"']+)["']/i);
+  if (vbMatch) {
+    const parts = vbMatch[1].trim().split(/[\s,]+/).map(Number);
+    if (parts.length === 4 && parts.every(n => !isNaN(n)) && parts[2] > 0 && parts[3] > 0) {
+      [targetVbX, targetVbY, targetVbW, targetVbH] = parts;
+    }
+  }
+  const preserveMatch = svgCode.match(/<svg[^>]*\bpreserveAspectRatio\s*=\s*["']([^"']+)["']/i);
+  const preserveVal = preserveMatch ? preserveMatch[1].trim() : 'xMidYMid meet';
+  let drawGroupTransform = '';
+  if (vbWidth > 0 && vbHeight > 0 && targetVbW > 0 && targetVbH > 0) {
+    if (preserveVal === 'none') {
+      const sx = targetVbW / vbWidth;
+      const sy = targetVbH / vbHeight;
+      if (Math.abs(sx - 1) > 1e-4 || Math.abs(sy - 1) > 1e-4 || Math.abs(targetVbX) > 1e-4 || Math.abs(targetVbY) > 1e-4) {
+        drawGroupTransform = `transform="translate(${targetVbX.toFixed(3)}, ${targetVbY.toFixed(3)}) scale(${sx.toFixed(5)}, ${sy.toFixed(5)})"`;
+      }
+    } else {
+      const fitScale = Math.min(vbWidth / targetVbW, vbHeight / targetVbH);
+      const offsetX = (vbWidth - targetVbW * fitScale) / 2;
+      const offsetY = (vbHeight - targetVbH * fitScale) / 2;
+      const invScale = 1 / fitScale;
+      const tx = targetVbX - offsetX * invScale;
+      const ty = targetVbY - offsetY * invScale;
+      if (Math.abs(invScale - 1) > 1e-4 || Math.abs(tx) > 1e-4 || Math.abs(ty) > 1e-4) {
+        drawGroupTransform = `transform="translate(${tx.toFixed(3)}, ${ty.toFixed(3)}) scale(${invScale.toFixed(5)})"`;
+      }
+    }
+  }
+
   const elementsMarkup = customObjects.map(obj => {
     if (!obj || !obj.id) return '';
     const layerId = obj.id;
@@ -328,7 +360,9 @@ export function injectCanvasObjectsIntoSvg(svgCode, customObjects = [], vbWidth 
 
       return `
   <g data-layer-id="${layerId}" data-layer-name="${layerName}">
+    ${drawGroupTransform ? `<g ${drawGroupTransform}>` : ''}
     <path d="${obj.pathData}" fill="none" stroke="${stroke}" stroke-width="${strokeW}" stroke-linecap="round" stroke-linejoin="round" opacity="${drawOpacity}" ${pathFilter}/>
+    ${drawGroupTransform ? '</g>' : ''}
   </g>`;
     }
 

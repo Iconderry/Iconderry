@@ -2340,8 +2340,28 @@ export default function App() {
           }
           const baseTransform = node ? (node.getAttribute('data-base-transform') || '') : '';
           const isHtml = node ? (Boolean(node.closest('foreignObject')) || node.tagName?.toLowerCase() === 'div' || node.tagName?.toLowerCase() === 'span') : false;
-          const parentMatrix = (isHtml && node) ? getParentTransformMatrix(node) : null;
-          const invParentMatrix = (parentMatrix && !parentMatrix.isIdentity) ? parentMatrix.inverse() : null;
+          let invParentMatrix = null;
+          if (isHtml && node) {
+            const parentMatrix = getParentTransformMatrix(node);
+            if (parentMatrix && !parentMatrix.isIdentity) {
+              invParentMatrix = parentMatrix.inverse();
+              invParentMatrix.e = 0;
+              invParentMatrix.f = 0;
+            }
+          } else if (node && svgEl && node.parentElement && node.parentElement !== svgEl && typeof node.parentElement.getScreenCTM === 'function' && typeof svgEl.getScreenCTM === 'function') {
+            try {
+              const svgCTM = svgEl.getScreenCTM();
+              const parentCTM = node.parentElement.getScreenCTM();
+              if (svgCTM && parentCTM) {
+                const m = DOMMatrix.fromMatrix(parentCTM.inverse().multiply(svgCTM));
+                m.e = 0;
+                m.f = 0;
+                if (Math.abs(m.a - 1) > 1e-4 || Math.abs(m.b) > 1e-4 || Math.abs(m.c) > 1e-4 || Math.abs(m.d - 1) > 1e-4) {
+                  invParentMatrix = m;
+                }
+              }
+            } catch (_) {}
+          }
           return { id, cleanId, node, origAttr, baseTransform, isHtml, invParentMatrix };
         }).filter(item => item.node);
 
